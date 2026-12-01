@@ -61,6 +61,7 @@ Le style est **celui des 11 réels de référence de Klubik** : sous-titres mot 
 
 ### 3.1 Récupérer les rushes
 - Dossier du Drive partagé « Tout le monde disposant du lien » : liste avec `https://drive.google.com/embeddedfolderview?id=<id>`, téléchargement avec `https://drive.usercontent.google.com/download?id=<id>&export=download&confirm=t`. Sinon, le connecteur Google Drive.
+- **Vérifie le poids avant de télécharger** (`fileSize` donné par le connecteur Google Drive). **Au-delà de 1 Go, ne télécharge pas** : dis à Timothé le nom et le poids du fichier, et demande-lui une version allégée (1080p, quelques centaines de Mo au plus) dans « Klubik - Robin/Tournages ». Les tournages faits au téléphone passent en général sans souci. Ne tente pas de récupérer un extrait d'un gros fichier sans son accord : ça ne marche pas avec toutes les caméras.
 - Les rushes sont lourds (parfois 4K ou plusieurs Go) : fais une **copie de travail** légère : `ffmpeg -i rush.MOV -vf scale=-2:1080 -c:v libx264 -crf 23 -preset veryfast -c:a aac proxy.mp4`.
 - 20 rushes au maximum par réel. Si le dossier contient plus, demande lesquels.
 
