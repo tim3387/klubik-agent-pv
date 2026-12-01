@@ -89,8 +89,8 @@
       "content": "/root/.cache/hyperframes/history/3a7202ba-0825-442a-b10e-ca1026e3c421/blobs/05/053a9cb21530645f763159def95fdd369377b3c8992d00f1f7e2876c75e28db2"
     },
     "index.html": {
-      "hash": "37f08dfc50a0f29b628c639560c602d71f019734876d0166543ef8e51fec9f18",
-      "content": "/root/.cache/hyperframes/history/3a7202ba-0825-442a-b10e-ca1026e3c421/blobs/37/37f08dfc50a0f29b628c639560c602d71f019734876d0166543ef8e51fec9f18"
+      "hash": "dc30c62bba49d539b8e0967694a129ac244d4b3af3ab5b38605d85cc18580bcb",
+      "content": "/root/.cache/hyperframes/history/3a7202ba-0825-442a-b10e-ca1026e3c421/blobs/dc/dc30c62bba49d539b8e0967694a129ac244d4b3af3ab5b38605d85cc18580bcb"
     }
   },
   "revisions": {},
@@ -106,9 +106,9 @@
   },
   "renders": {
     "latest": {
-      "id": "f0222142-8e1b-409d-84d6-fe5537516349",
-      "completedAt": 1796150774001,
-      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/orange-brouillon.mp4",
+      "id": "2fe40d16-50eb-45fd-8f86-9b6cd79820e1",
+      "completedAt": 1794503855707,
+      "output": "/tmp/claude-0/-home-user-KUBLIK/1590d3fb-1f72-5161-8092-e3190cf207cf/scratchpad/hfrun/r3.mp4",
       "status": "completed",
       "revision": null
     },

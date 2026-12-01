@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=1080, height=1920">
-<title>Klubik - Ton club mérite mieux (orange)</title>
+<title>Klubik - Ton club mérite mieux</title>
 <script src="assets/gsap.min.js"></script>
 <style>
 @font-face{font-family:M;font-weight:600;src:url(assets/montserrat-latin-600-normal.woff2) format("woff2")}
@@ -13,29 +13,29 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden;background:#050B22}
 #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#050B22;font-family:M,sans-serif;color:#fff}
-.field{position:absolute;inset:0;background:radial-gradient(900px 900px at 50% 45%,rgba(255,106,19,.30),transparent 70%),linear-gradient(#071033,#040920)}
+.field{position:absolute;inset:0;background:radial-gradient(900px 900px at 50% 45%,rgba(19,83,244,.30),transparent 70%),linear-gradient(#071033,#040920)}
 .scene{position:absolute;inset:0;overflow:hidden}
 .T{font-weight:900;text-transform:uppercase;letter-spacing:-.04em;line-height:.9}
-.b{color:#FF7A1F;text-shadow:0 0 50px rgba(255,106,19,.75)}
+.b{color:#2F6BFF;text-shadow:0 0 50px rgba(19,83,244,.75)}
 .cap{position:absolute;left:0;right:0;text-align:center;font:700 22px/1 M;letter-spacing:.32em;text-transform:uppercase;color:rgba(255,255,255,.55)}
 .ring{position:absolute;left:290px;top:520px;width:500px;height:500px}
 .ico{position:absolute;left:390px;top:620px;width:300px;height:300px;opacity:0}
 .sport{position:absolute;left:0;right:0;top:1090px;text-align:center;font:900 96px/1 M;letter-spacing:-.03em;text-transform:uppercase;opacity:0}
-.idx{position:absolute;left:0;right:0;top:1210px;text-align:center;font:700 26px/1 M;letter-spacing:.3em;color:#FF7A1F;opacity:0}
+.idx{position:absolute;left:0;right:0;top:1210px;text-align:center;font:700 26px/1 M;letter-spacing:.3em;color:#2F6BFF;opacity:0}
 .phone{position:absolute;width:330px;height:690px;border-radius:52px;background:#0A0A0A;padding:12px;box-shadow:0 50px 90px -20px rgba(0,0,0,.7),0 0 0 2px rgba(255,255,255,.08)}
 .phone .sc{width:100%;height:100%;border-radius:42px;overflow:hidden;background:#111}
 .phone img{width:100%;height:100%;object-fit:cover;display:block}
-.word{position:absolute;left:0;right:0;top:820px;text-align:center;font:900 190px/1 M;letter-spacing:-.05em;text-transform:uppercase;color:#FF7A1F;text-shadow:0 0 60px rgba(255,106,19,.8);opacity:0;white-space:nowrap}
+.word{position:absolute;left:0;right:0;top:820px;text-align:center;font:900 190px/1 M;letter-spacing:-.05em;text-transform:uppercase;color:#2F6BFF;text-shadow:0 0 60px rgba(19,83,244,.8);opacity:0;white-space:nowrap}
 .svc{position:absolute;left:0;right:0;top:560px;text-align:center;font:700 26px/1 M;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.7);opacity:0}
 .stat{position:absolute;inset:0;opacity:0}
-.stat .n{position:absolute;left:0;right:0;top:620px;text-align:center;font:900 400px/1 M;letter-spacing:-.06em;color:#FF7A1F;text-shadow:0 0 90px rgba(255,106,19,.9)}
+.stat .n{position:absolute;left:0;right:0;top:620px;text-align:center;font:900 400px/1 M;letter-spacing:-.06em;color:#2F6BFF;text-shadow:0 0 90px rgba(19,83,244,.9)}
 .stat .l{position:absolute;left:0;right:0;top:1040px;text-align:center;font:900 80px/1 M;text-transform:uppercase;letter-spacing:-.03em}
 .stat .s{position:absolute;left:0;right:0;top:1140px;text-align:center;font:700 26px/1 M;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.55)}
-.ray{position:absolute;left:540px;top:820px;width:4px;height:180px;margin-left:-2px;background:linear-gradient(transparent,rgba(255,122,31,.9));transform-origin:50% 0;border-radius:4px}
+.ray{position:absolute;left:540px;top:820px;width:4px;height:180px;margin-left:-2px;background:linear-gradient(transparent,rgba(47,107,255,.9));transform-origin:50% 0;border-radius:4px}
 .pl{display:block;overflow:hidden;padding:4px 0}
 .pl>span{display:inline-block}
-.box{background:#FF6A13;padding:6px 26px 10px;box-shadow:0 0 60px rgba(255,106,19,.7)}
-#flashB{position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#FF9133,#FF6A13 60%,#D9480F);opacity:0}
+.box{background:#1353F4;padding:6px 26px 10px;box-shadow:0 0 60px rgba(19,83,244,.7)}
+#flashB{position:absolute;inset:0;background:radial-gradient(circle at 50% 50%,#3B7BFF,#1353F4 60%,#0C3ECC);opacity:0}
 </style>
 </head>
 <body>
@@ -46,7 +46,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#050B22}
   </svg>
 
   <!-- S1 slam, on blue -->
-  <div id="s1" class="scene clip" data-start="0" data-duration="1.7" data-track-index="2" style="background:radial-gradient(circle at 50% 45%,#FF9133,#FF6A13 55%,#D9480F)">
+  <div id="s1" class="scene clip" data-start="0" data-duration="1.7" data-track-index="2" style="background:radial-gradient(circle at 50% 45%,#3B7BFF,#1353F4 55%,#0C3ECC)">
     <div class="T" style="position:absolute;left:70px;top:330px;font-size:250px;color:#081236">
       <div class="w1">Ton</div><div class="w2">club</div><div class="w3" style="font-size:212px">mérite</div><div class="w4" style="color:#fff;font-size:226px">mieux.</div>
     </div>
@@ -56,8 +56,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#050B22}
   <div id="s2" class="scene clip" data-start="1.7" data-duration="3.4" data-track-index="3">
     <div class="cap" style="top:300px">Clubs amateurs · partout en France</div>
     <svg class="ring" viewBox="0 0 500 500">
-      <circle cx="250" cy="250" r="236" fill="none" stroke="rgba(255,122,31,.25)" stroke-width="2"/>
-      <circle id="arc" cx="250" cy="250" r="214" fill="none" stroke="#FF7A1F" stroke-width="8" stroke-linecap="round" stroke-dasharray="1345" stroke-dashoffset="1345" style="filter:drop-shadow(0 0 18px #FF7A1F)"/>
+      <circle cx="250" cy="250" r="236" fill="none" stroke="rgba(47,107,255,.25)" stroke-width="2"/>
+      <circle id="arc" cx="250" cy="250" r="214" fill="none" stroke="#2F6BFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="1345" stroke-dashoffset="1345" style="filter:drop-shadow(0 0 18px #2F6BFF)"/>
       <g id="ticks" stroke="rgba(255,255,255,.35)" stroke-width="3"></g>
     </svg>
     <svg class="ico" viewBox="0 0 160 160" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="80" cy="80" r="62"/><path d="M80 18c-20 22-20 102 0 124M80 18c20 22 20 102 0 124M22 62c34 10 82 10 116 0M22 98c34-10 82-10 116 0"/></svg>
@@ -105,7 +105,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#050B22}
 
   <!-- S7 the promise -->
   <div id="s7" class="scene clip" data-start="14.3" data-duration="2.9" data-track-index="8">
-    <div class="cap" style="top:640px;color:#FF7A1F">Notre promesse</div>
+    <div class="cap" style="top:640px;color:#2F6BFF">Notre promesse</div>
     <div class="T" style="position:absolute;left:0;right:0;top:720px;text-align:center;font-size:104px">
       <div class="pl"><span>Une image pro.</span></div>
       <div class="pl"><span class="box">Sur le terrain.</span></div>
@@ -117,11 +117,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#050B22}
   <!-- S8 brand -->
   <div id="s8" class="scene clip" data-start="17.2" data-duration="2.8" data-track-index="9">
     <svg id="ring2" viewBox="0 0 500 500" style="position:absolute;left:240px;top:500px;width:600px;height:600px">
-      <circle cx="250" cy="250" r="236" fill="none" stroke="rgba(255,122,31,.25)" stroke-width="2"/>
-      <circle id="arc2" cx="250" cy="250" r="214" fill="none" stroke="#FF7A1F" stroke-width="8" stroke-linecap="round" stroke-dasharray="1345" stroke-dashoffset="1345" style="filter:drop-shadow(0 0 18px #FF7A1F)"/>
+      <circle cx="250" cy="250" r="236" fill="none" stroke="rgba(47,107,255,.25)" stroke-width="2"/>
+      <circle id="arc2" cx="250" cy="250" r="214" fill="none" stroke="#2F6BFF" stroke-width="8" stroke-linecap="round" stroke-dasharray="1345" stroke-dashoffset="1345" style="filter:drop-shadow(0 0 18px #2F6BFF)"/>
     </svg>
     <img id="logo" src="assets/logo-blanc.png" style="position:absolute;left:340px;top:740px;width:400px" alt="">
-    <div id="cta" style="position:absolute;left:230px;top:1230px;width:620px;height:112px;border-radius:999px;background:#FF6A13;display:grid;place-items:center;font:800 40px/1 M;box-shadow:0 0 60px rgba(255,106,19,.8)">Parle-nous de ton club</div>
+    <div id="cta" style="position:absolute;left:230px;top:1230px;width:620px;height:112px;border-radius:999px;background:#1353F4;display:grid;place-items:center;font:800 40px/1 M;box-shadow:0 0 60px rgba(19,83,244,.8)">Parle-nous de ton club</div>
     <div id="url" class="cap" style="top:1380px;color:rgba(255,255,255,.7)">klubik.pro</div>
     <div id="black" style="position:absolute;inset:0;background:#000;opacity:0"></div>
     <img id="endlogo" src="assets/logo-blanc.png" style="position:absolute;left:290px;top:880px;width:500px;opacity:0" alt="">
