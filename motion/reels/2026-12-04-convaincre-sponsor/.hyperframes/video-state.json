@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "4da555e6-f06a-4aa9-bce9-0e28d34c40d5",
-  "currentRevision": "db871996-cef8-4213-bbed-4c94f0cfc87c",
+  "currentRevision": "22ed0c5c-8d80-432b-8195-a05a0f3c3083",
   "pendingChanges": false,
   "files": {
     "assets/bg.jpg": {
@@ -113,16 +113,20 @@
       "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/c6/c6f4c56223cbadbb578b710a640222e19594f68231ed944084a504104db50210"
     },
     "index.html": {
-      "hash": "6d8f042d7dd5880b0b80a46c9c7e926991413aa467d756439cd26167435823f2",
-      "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/6d/6d8f042d7dd5880b0b80a46c9c7e926991413aa467d756439cd26167435823f2"
-    },
-    "assets/stgilles-calendrier.webp": {
-      "hash": "1e35d5010fdd585488827fdb46e7949a011daf95649943b9e5161aa7bf90346c",
-      "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/1e/1e35d5010fdd585488827fdb46e7949a011daf95649943b9e5161aa7bf90346c"
+      "hash": "098448d122378a9f4b543f2b5c02ce1669a9730fae0fc5625a3dc19be7c71c53",
+      "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/09/098448d122378a9f4b543f2b5c02ce1669a9730fae0fc5625a3dc19be7c71c53"
     },
     "assets/jaisle-maillot-dos.webp": {
       "hash": "c017c4883a100e696c7ff4b0a966de575f31ed83db1446c67595c6d90c1c2234",
       "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/c0/c017c4883a100e696c7ff4b0a966de575f31ed83db1446c67595c6d90c1c2234"
+    },
+    "assets/stgilles-calendrier.webp": {
+      "hash": "0f2e8de542971133c14adfa45f287d67f98c0d521ba93e1224c6f0a308a0535b",
+      "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/0f/0f2e8de542971133c14adfa45f287d67f98c0d521ba93e1224c6f0a308a0535b"
+    },
+    "assets/stgilles-jourdematch.webp": {
+      "hash": "df97b04987f2f76e891d339aaf35c89b0e355b618a2800e7bce4f3412c60f391",
+      "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/df/df97b04987f2f76e891d339aaf35c89b0e355b618a2800e7bce4f3412c60f391"
     }
   },
   "revisions": {
@@ -178,6 +182,29 @@
           "after": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/6d/6d8f042d7dd5880b0b80a46c9c7e926991413aa467d756439cd26167435823f2"
         }
       }
+    },
+    "22ed0c5c-8d80-432b-8195-a05a0f3c3083": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796401573202,
+      "endedAt": 1796401573212,
+      "files": {
+        "assets/stgilles-calendrier.webp": {
+          "before": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/1e/1e35d5010fdd585488827fdb46e7949a011daf95649943b9e5161aa7bf90346c",
+          "after": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/0f/0f2e8de542971133c14adfa45f287d67f98c0d521ba93e1224c6f0a308a0535b"
+        },
+        "assets/stgilles-jourdematch.webp": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/df/df97b04987f2f76e891d339aaf35c89b0e355b618a2800e7bce4f3412c60f391"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/6d/6d8f042d7dd5880b0b80a46c9c7e926991413aa467d756439cd26167435823f2",
+          "after": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/09/098448d122378a9f4b543f2b5c02ce1669a9730fae0fc5625a3dc19be7c71c53"
+        }
+      }
     }
   },
   "checks": {
@@ -192,15 +219,15 @@
   },
   "renders": {
     "latest": {
-      "id": "df8d2af2-1e06-47d4-90f0-a393df6bec39",
-      "completedAt": 1796401336830,
-      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/sponsor-v4.mp4",
+      "id": "2d61b67a-78c6-43a1-897d-ce9634203837",
+      "completedAt": 1796401692767,
+      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/sponsor-v5.mp4",
       "status": "completed",
-      "revision": "db871996-cef8-4213-bbed-4c94f0cfc87c"
+      "revision": "22ed0c5c-8d80-432b-8195-a05a0f3c3083"
     },
     "retainedRevisions": [
-      "db871996-cef8-4213-bbed-4c94f0cfc87c",
-      "fb894e29-3068-4273-bd37-9890a752f78a"
+      "22ed0c5c-8d80-432b-8195-a05a0f3c3083",
+      "db871996-cef8-4213-bbed-4c94f0cfc87c"
     ]
   },
   "pendingArtifactCleanup": []

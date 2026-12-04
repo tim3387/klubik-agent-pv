@@ -67,7 +67,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
       <div class="pill c">Ton calendrier</div>
     </div>
     <div style="position:absolute;left:210px;top:860px;width:660px;height:825px;perspective:1800px">
-      <div id="s2blank" class="card eye" style="inset:0;opacity:0"><svg viewBox="0 0 24 24" style="position:absolute;left:50%;top:50%;width:46%;transform:translate(-50%,-50%)"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" fill="none" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M3.5 3.5l17 17" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg></div>
+      <div id="s2blank" class="card" style="inset:0;opacity:0"><img src="assets/stgilles-jourdematch.webp" alt=""></div>
       <div class="card f" style="inset:0"><img src="assets/jaisle-maillot-dos.webp" style="object-fit:contain;background:#fff" alt=""></div>
       <div class="card f" style="inset:0"><img src="assets/stetienne-victoire.webp" alt=""></div>
       <div class="card f" style="inset:0"><img src="assets/stgilles-calendrier.webp" alt=""></div>
@@ -82,8 +82,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
     </div>
     <div id="s3wrap" style="position:absolute;left:290px;top:960px;width:500px;height:625px;perspective:1600px">
       <div id="s3flip" style="position:absolute;inset:0;transform-style:preserve-3d">
-        <div class="card eye" style="inset:0;backface-visibility:hidden"><svg viewBox="0 0 24 24" style="position:absolute;left:50%;top:50%;width:46%;transform:translate(-50%,-50%)"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" fill="none" stroke="#fff" stroke-width="1.4" stroke-linejoin="round"/><circle cx="12" cy="12" r="3.2" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M3.5 3.5l17 17" stroke="#fff" stroke-width="1.4" stroke-linecap="round"/></svg></div>
-        <div class="card" style="inset:0;backface-visibility:hidden;transform:rotateY(180deg)"><img src="assets/patch.jpg" alt=""></div>
+        <div class="card" style="inset:0"><img src="assets/patch.jpg" alt=""></div>
       </div>
     </div>
   </div>
@@ -218,9 +217,9 @@ out("#s2", 9.04);
 // S3 : on crée tout ça, la feuille devient l'écusson
 inn("#s3", 9.3);
 lines("#s3", 9.32, .14);
-tl.fromTo("#s3flip", { rotateY: 0 }, { rotateY: 180, duration: .7, ease: "back.out(1.4)" }, 10.2);
-tl.fromTo("#s3wrap", { scale: 1 }, { scale: 1.12, duration: 1.4, ease: "power1.out" }, 10.25);
-flash(10.55);
+tl.fromTo("#s3flip", { y: 500, rotate: 8, scale: .8, opacity: 0 }, { y: 0, rotate: 0, scale: 1, opacity: 1, duration: .6, ease: "back.out(1.4)" }, 9.5);
+tl.fromTo("#s3wrap", { scale: 1 }, { scale: 1.1, duration: 1.8, ease: "power1.out" }, 9.9);
+flash(9.95);
 out("#s3", 11.54);
 
 // S4 : 3 maillots
