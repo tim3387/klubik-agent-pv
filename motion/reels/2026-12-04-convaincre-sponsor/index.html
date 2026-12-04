@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=1080, height=1920">
-<title>Klubik - Pour convaincre un sponsor</title>
+<title>Klubik - Un sponsor ne signe pas avec un club qu'il ne voit pas</title>
 <script src="assets/gsap.min.js"></script>
 <style>
 @font-face{font-family:M;font-weight:600;src:url(assets/montserrat-latin-600-normal.woff2) format("woff2")}
@@ -22,89 +22,87 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
 .line>span{display:inline-block;font-weight:900;text-transform:uppercase;letter-spacing:-.035em;font-size:128px}
 .blue{color:#1353F4}
 .sm>span{font-size:100px}
+.xs>span{font-size:58px;font-weight:800;letter-spacing:-.01em;color:#4A5372}
 .card{position:absolute;border-radius:30px;overflow:hidden;background:#fff;box-shadow:0 50px 90px -30px rgba(8,18,54,.38),0 12px 30px rgba(8,18,54,.10)}
 .card img{display:block;width:100%;height:100%;object-fit:cover}
 .pill{position:absolute;display:flex;align-items:center;gap:16px;background:#fff;border-radius:999px;padding:18px 36px 18px 18px;box-shadow:0 18px 40px -12px rgba(8,18,54,.25);font-weight:800;font-size:36px;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.chips{position:absolute;left:40px;right:40px;display:flex;flex-wrap:wrap;justify-content:center;gap:22px 20px}
+.chips .pill{position:relative}
 .chk{width:54px;height:54px;border-radius:50%;background:#1353F4;display:grid;place-items:center;flex:none}
 .chk svg{width:30px;height:30px}
 .num{font-weight:900;color:#1353F4;letter-spacing:-.06em;line-height:.8}
 .lbl{font-weight:900;text-transform:uppercase;letter-spacing:-.03em}
 .flash{position:absolute;inset:0;background:#fff;opacity:0}
 .f,.c{opacity:0}
-.blueplate{position:absolute;inset:0;background:#1353F4}
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="24.6" data-width="1080" data-height="1920" data-fps="30">
-  <div id="bg" class="bg clip" data-start="0" data-duration="21.8" data-track-index="0"></div>
-  <div id="grain" class="grain clip" data-start="0" data-duration="21.8" data-track-index="1"></div>
-  <img id="glass" class="clip" src="assets/bg.jpg" data-start="0" data-duration="21.8" data-track-index="11" style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;opacity:.55" alt="">
+<div id="root" data-composition-id="main" data-start="0" data-duration="27.6" data-width="1080" data-height="1920" data-fps="30">
+  <div id="bg" class="bg clip" data-start="0" data-duration="24.6" data-track-index="0"></div>
+  <div id="grain" class="grain clip" data-start="0" data-duration="24.6" data-track-index="1"></div>
+  <img id="glass" class="clip" src="assets/bg.jpg" data-start="0" data-duration="24.6" data-track-index="11" style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover;opacity:.55" alt="">
 
-  <!-- S1 hook -->
-  <div id="s1" class="scene clip" data-start="0" data-duration="3.3" data-track-index="2">
+  <!-- S1 accroche : « Un sponsor ne signe pas avec un club qu'il ne voit pas. » -->
+  <div id="s1" class="scene clip" data-start="0" data-duration="3.6" data-track-index="2">
     <div class="head">
-      <div class="line"><span>Pour convaincre</span></div>
-      <div class="line"><span>un sponsor,</span></div>
-      <div class="line"><span>il faut une</span></div>
-      <div class="line"><span class="blue">vraie image.</span></div>
+      <div class="line sm"><span>Un sponsor ne</span></div>
+      <div class="line sm"><span>signe pas avec</span></div>
+      <div class="line sm"><span>un club qu'il</span></div>
+      <div class="line sm"><span class="blue">ne voit pas.</span></div>
     </div>
     <div id="s1card" class="card" style="left:290px;top:960px;width:500px;height:625px"></div>
   </div>
 
-  <!-- S2 -->
-  <div id="s2" class="scene clip" data-start="3.3" data-duration="2.1" data-track-index="3">
-    <div class="head">
-      <div class="line"><span>On crée l'image</span></div>
-      <div class="line"><span class="blue">de ton club.</span></div>
+  <!-- S2 « Avant de te répondre, il regarde ton image : tes maillots, tes publications, ton calendrier. » -->
+  <div id="s2" class="scene clip" data-start="3.6" data-duration="5.7" data-track-index="3">
+    <div class="head" style="top:200px">
+      <div class="line xs"><span>Avant de te répondre,</span></div>
+      <div class="line sm"><span>il regarde</span></div>
+      <div class="line sm"><span class="blue">ton image.</span></div>
     </div>
-    <div id="s2wrap" style="position:absolute;left:290px;top:960px;width:500px;height:625px;perspective:1600px">
-      <div id="s2flip" style="position:absolute;inset:0;transform-style:preserve-3d">
+    <div class="chips" style="top:560px">
+      <div class="pill c">Tes maillots</div>
+      <div class="pill c">Tes publications</div>
+      <div class="pill c">Ton calendrier</div>
+    </div>
+    <div style="position:absolute;left:210px;top:860px;width:660px;height:825px;perspective:1800px">
+      <div id="s2blank" class="card" style="inset:0;opacity:0"><img src="assets/poster.jpg" style="filter:blur(22px) saturate(.6);transform:scale(1.15)" alt=""></div>
+      <div class="card f" style="inset:0"><img src="assets/jaisle-maillot-exterieur.webp" alt=""></div>
+      <div class="card f" style="inset:0"><img src="assets/stetienne-victoire.webp" alt=""></div>
+      <div class="card f" style="inset:0"><img src="assets/jaisle-calendrier.webp" alt=""></div>
+    </div>
+  </div>
+
+  <!-- S3 « Nous, on crée tout ça pour ton club. » -->
+  <div id="s3" class="scene clip" data-start="9.3" data-duration="2.5" data-track-index="4">
+    <div class="head">
+      <div class="line sm"><span>On crée tout ça</span></div>
+      <div class="line"><span class="blue">pour ton club.</span></div>
+    </div>
+    <div id="s3wrap" style="position:absolute;left:290px;top:960px;width:500px;height:625px;perspective:1600px">
+      <div id="s3flip" style="position:absolute;inset:0;transform-style:preserve-3d">
         <div class="card" style="inset:0;backface-visibility:hidden"></div>
         <div class="card" style="inset:0;backface-visibility:hidden;transform:rotateY(180deg)"><img src="assets/patch.jpg" alt=""></div>
       </div>
     </div>
   </div>
 
-  <!-- S3 maillots -->
-  <div id="s3" class="scene clip" data-start="5.4" data-duration="3.2" data-track-index="4">
+  <!-- S4 « Trois maillots dessinés sur mesure » -->
+  <div id="s4" class="scene clip" data-start="11.8" data-duration="2.1" data-track-index="5">
     <div style="position:absolute;left:0;right:0;top:230px;display:flex;justify-content:center;align-items:flex-end;gap:26px">
-      <div id="s3num" class="num" style="font-size:300px">1</div>
+      <div id="s4num" class="num" style="font-size:300px">1</div>
       <div style="padding-bottom:22px">
-        <div class="line"><span class="lbl" style="font-size:96px;letter-spacing:-.03em">maillots</span></div>
+        <div class="line"><span class="lbl" style="font-size:96px">maillots</span></div>
         <div class="line"><span class="lbl" style="font-size:60px">sur-mesure</span></div>
       </div>
     </div>
-    <div id="s3pill" class="pill" style="left:50%;top:660px;transform:translateX(-50%)"><div class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Aux couleurs de ton club</div>
-    <div id="s3a" class="card" style="left:240px;top:800px;width:600px;height:796px"><img src="assets/jersey.jpg" alt=""></div>
-    <div id="s3b" class="card" style="left:40px;top:860px;width:1000px;height:715px"><img src="assets/jaisle-maillot-exterieur.webp" alt=""></div>
+    <div id="s4pill" class="pill" style="left:50%;top:660px;transform:translateX(-50%)"><div class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Aux couleurs de ton club</div>
+    <div id="s4a" class="card" style="left:240px;top:800px;width:600px;height:796px"><img src="assets/jersey.jpg" alt=""></div>
+    <div id="s4b" class="card" style="left:40px;top:860px;width:1000px;height:715px"><img src="assets/jaisle-maillot.webp" alt=""></div>
   </div>
 
-  <!-- S4 visuels de la saison -->
-  <div id="s4" class="scene clip" data-start="8.6" data-duration="4.0" data-track-index="5">
-    <div class="head" style="top:220px">
-      <div class="line sm"><span>Tous tes visuels</span></div>
-      <div class="line sm"><span class="blue">de la saison.</span></div>
-    </div>
-    <div id="chips" style="position:absolute;left:40px;right:40px;top:500px;height:320px">
-      <div class="pill c" style="left:0;top:0">Jour de match</div>
-      <div class="pill c" style="left:440px;top:0">Match</div>
-      <div class="pill c" style="left:705px;top:0">Score</div>
-      <div class="pill c" style="left:40px;top:108px">Partenaires</div>
-      <div class="pill c" style="left:470px;top:108px">Bienvenue</div>
-      <div class="pill c" style="left:260px;top:216px">Calendrier</div>
-    </div>
-    <div style="position:absolute;left:210px;top:860px;width:660px;height:825px;perspective:1800px">
-      <div class="card f" style="inset:0"><img src="assets/poster.jpg" alt=""></div>
-      <div class="card f" style="inset:0"><img src="assets/jaisle-match.webp" alt=""></div>
-      <div class="card f" style="inset:0"><img src="assets/stetienne-victoire.webp" alt=""></div>
-      <div class="card f" style="inset:0"><img src="assets/stetienne-partenaire.webp" alt=""></div>
-      <div class="card f" style="inset:0"><img src="assets/canva-3.webp" alt=""></div>
-      <div class="card f" style="inset:0"><img src="assets/jaisle-calendrier.webp" alt=""></div>
-    </div>
-  </div>
-
-  <!-- S5 templates -->
-  <div id="s5" class="scene clip" data-start="12.6" data-duration="3.0" data-track-index="6">
+  <!-- S5 « dix templates Canva modifiables en deux minutes » -->
+  <div id="s5" class="scene clip" data-start="13.9" data-duration="2.8" data-track-index="6">
     <div style="position:absolute;left:0;right:0;top:220px;display:flex;justify-content:center;align-items:flex-end;gap:26px">
       <div id="s5num" class="num" style="font-size:300px">0</div>
       <div style="padding-bottom:22px">
@@ -112,9 +110,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
         <div class="line"><span class="lbl" style="font-size:60px">modifiables</span></div>
       </div>
     </div>
-    <div id="s5p1" class="pill" style="left:50%;top:620px;transform:translateX(-50%)"><div class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Sur Canva, en 2 minutes</div>
-    <div id="s5p2" class="pill" style="left:50%;top:740px;transform:translateX(-50%)"><div class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>+ calendrier sur 3 mois</div>
-    <div style="position:absolute;left:310px;top:1000px;width:460px;height:575px">
+    <div id="s5p1" class="pill" style="left:50%;top:640px;transform:translateX(-50%)"><div class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Sur Canva, en 2 minutes</div>
+    <div style="position:absolute;left:310px;top:960px;width:460px;height:575px">
       <div class="card t" style="inset:0"><img src="assets/canva-2.webp" alt=""></div>
       <div class="card t" style="inset:0"><img src="assets/canva-4.webp" alt=""></div>
       <div class="card t" style="inset:0"><img src="assets/canva-5.webp" alt=""></div>
@@ -123,13 +120,27 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
     </div>
   </div>
 
-  <!-- S6 publier -->
-  <div id="s6" class="scene clip" data-start="15.6" data-duration="3.0" data-track-index="7">
-    <div class="head" style="top:220px">
-      <div class="line sm"><span>Tu n'as plus qu'à</span></div>
+  <!-- S6 « et trois mois de calendrier déjà prêts » -->
+  <div id="s6" class="scene clip" data-start="16.7" data-duration="2.7" data-track-index="7">
+    <div style="position:absolute;left:0;right:0;top:230px;display:flex;justify-content:center;align-items:flex-end;gap:26px">
+      <div id="s6num" class="num" style="font-size:300px">1</div>
+      <div style="padding-bottom:22px">
+        <div class="line"><span class="lbl" style="font-size:96px">mois</span></div>
+        <div class="line"><span class="lbl" style="font-size:60px">de calendrier</span></div>
+      </div>
+    </div>
+    <div id="s6pill" class="pill" style="left:50%;top:660px;transform:translateX(-50%)"><div class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Déjà prêts</div>
+    <div id="s6card" class="card" style="left:210px;top:820px;width:660px;height:825px"><img src="assets/jaisle-calendrier.webp" alt=""></div>
+  </div>
+
+  <!-- S7 « Toi, tu n'as plus qu'à publier. » -->
+  <div id="s7" class="scene clip" data-start="19.4" data-duration="2.4" data-track-index="8">
+    <div class="head" style="top:200px">
+      <div class="line sm"><span>Toi, tu n'as</span></div>
+      <div class="line sm"><span>plus qu'à</span></div>
       <div class="line"><span class="blue">publier.</span></div>
     </div>
-    <div id="phone" style="position:absolute;left:265px;top:560px;width:550px;height:1120px;border-radius:72px;background:#0A0A0A;padding:18px;box-shadow:0 60px 110px -30px rgba(8,18,54,.5)">
+    <div id="phone" style="position:absolute;left:265px;top:620px;width:550px;height:1120px;border-radius:72px;background:#0A0A0A;padding:18px;box-shadow:0 60px 110px -30px rgba(8,18,54,.5)">
       <div style="position:absolute;left:50%;top:30px;width:150px;height:38px;margin-left:-75px;border-radius:20px;background:#0A0A0A;z-index:3"></div>
       <div style="position:relative;width:100%;height:100%;border-radius:56px;overflow:hidden;background:#fff">
         <div style="height:150px;display:flex;align-items:flex-end;gap:16px;padding:0 28px 18px;border-bottom:1px solid #E6E9F2">
@@ -143,128 +154,140 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
         <div id="ripple" style="position:absolute;left:250px;bottom:80px;width:40px;height:40px;margin:-20px;border-radius:50%;border:6px solid #fff;opacity:0"></div>
       </div>
     </div>
-    <svg id="cursor" viewBox="0 0 64 80" style="position:absolute;left:780px;top:1620px;width:92px;height:115px;filter:drop-shadow(0 10px 14px rgba(8,18,54,.35))"><path d="M10 6 L10 62 L24 50 L34 74 L44 70 L34 46 L54 46 Z" fill="#fff" stroke="#081236" stroke-width="4" stroke-linejoin="round"/></svg>
+    <svg id="cursor" viewBox="0 0 64 80" style="position:absolute;left:780px;top:1680px;width:92px;height:115px;filter:drop-shadow(0 10px 14px rgba(8,18,54,.35))"><path d="M10 6 L10 62 L24 50 L34 74 L44 70 L34 46 L54 46 Z" fill="#fff" stroke="#081236" stroke-width="4" stroke-linejoin="round"/></svg>
   </div>
 
-  <!-- S7 CTA -->
-  <div id="s7" class="scene clip" data-start="18.6" data-duration="3.2" data-track-index="8">
-    <div class="head" style="top:230px">
-      <div class="line"><span>Parle-nous</span></div>
-      <div class="line"><span class="blue">de ton club.</span></div>
+  <!-- S8 « Commente SPONSOR et on t'écrit en privé. » -->
+  <div id="s8" class="scene clip" data-start="21.8" data-duration="2.8" data-track-index="9">
+    <div class="head" style="top:220px">
+      <div class="line sm"><span>Commente</span></div>
+      <div class="line"><span class="blue" style="font-size:118px">« Sponsor »</span></div>
     </div>
-    <img id="kubo" src="assets/kubo-coucou.png" style="position:absolute;left:300px;top:640px;width:480px" alt="">
-    <img id="s7logo" src="assets/logo-officiel.png" style="position:absolute;left:315px;top:1330px;width:450px" alt="">
-    <div id="cta" style="position:absolute;left:220px;top:1520px;width:640px;height:118px;border-radius:999px;background:#1353F4;color:#fff;display:grid;place-items:center;font-weight:800;font-size:40px;box-shadow:0 30px 60px -18px rgba(19,83,244,.65)">Parler de mon club</div>
-    <div id="url" style="position:absolute;left:0;right:0;top:1680px;text-align:center;font-weight:700;font-size:34px;letter-spacing:.14em;color:#4A5372">KLUBIK.PRO</div>
+    <img id="kubo" src="assets/kubo-coucou.png" style="position:absolute;left:320px;top:590px;width:440px" alt="">
+    <div id="cta" style="position:absolute;left:170px;top:1290px;width:740px;height:118px;border-radius:999px;background:#1353F4;color:#fff;display:grid;place-items:center;font-weight:800;font-size:42px;box-shadow:0 30px 60px -18px rgba(19,83,244,.65)">On t'écrit en privé</div>
+    <img id="s8logo" src="assets/logo-officiel.png" style="position:absolute;left:340px;top:1480px;width:400px" alt="">
+    <div id="url" style="position:absolute;left:0;right:0;top:1660px;text-align:center;font-weight:700;font-size:34px;letter-spacing:.14em;color:#4A5372">KLUBIK.PRO</div>
   </div>
 
-  <!-- S8 end -->
-  <div id="s8" class="scene clip" data-start="21.8" data-duration="2.8" data-track-index="9" style="background:#000">
+  <!-- S9 fin : logo sur noir -->
+  <div id="s9" class="scene clip" data-start="24.6" data-duration="3.0" data-track-index="14" style="background:#000">
     <img id="endlogo" src="assets/logo-officiel.png" style="position:absolute;left:240px;top:880px;width:600px" alt="">
   </div>
 
-  <div id="flash" class="flash clip" data-start="0" data-duration="24.6" data-track-index="10"></div>
-  <div id="noise" class="clip" data-start="0" data-duration="24.6" data-track-index="12" style="position:absolute;inset:0;background:url(assets/noise.png);mix-blend-mode:overlay;opacity:.07"></div>
-  <div id="vig" class="clip" data-start="0" data-duration="24.6" data-track-index="13" style="position:absolute;inset:0;background:radial-gradient(130% 90% at 50% 50%,transparent 60%,rgba(8,18,54,.18) 100%)"></div>
+  <div id="flash" class="flash clip" data-start="0" data-duration="27.6" data-track-index="10"></div>
+  <div id="noise" class="clip" data-start="0" data-duration="27.6" data-track-index="12" style="position:absolute;inset:0;background:url(assets/noise.png);mix-blend-mode:overlay;opacity:.07"></div>
+  <div id="vig" class="clip" data-start="0" data-duration="27.6" data-track-index="13" style="position:absolute;inset:0;background:radial-gradient(130% 90% at 50% 50%,transparent 60%,rgba(8,18,54,.18) 100%)"></div>
 </div>
 
 <script>
 window.__timelines = window.__timelines || {};
 var tl = gsap.timeline({ paused: true });
 var E = "expo.out", P = "power3.in";
+var CHK = '<div class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>';
 function lines(sel, t, st) { tl.fromTo(sel + " .line>span", { yPercent: 115, rotate: 4 }, { yPercent: 0, rotate: 0, duration: .55, ease: E, stagger: st || .12 }, t); }
 function out(sel, t) { tl.to(sel, { y: -140, filter: "blur(18px)", opacity: 0, duration: .26, ease: P }, t); }
 function inn(sel, t) { tl.fromTo(sel, { y: 160, filter: "blur(18px)", opacity: 0 }, { y: 0, filter: "blur(0px)", opacity: 1, duration: .4, ease: E }, t); }
 function count(sel, from, to, t, d) { var o = { v: from }; tl.to(o, { v: to, duration: d, ease: "power2.out", onUpdate: function () { document.querySelector(sel).textContent = Math.round(o.v); } }, t); }
 function flash(t) { tl.fromTo("#flash", { opacity: .85 }, { opacity: 0, duration: .22, ease: "power2.out", immediateRender: false }, t); }
+function pop(sel, t) { tl.fromTo(sel, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: .42, ease: "back.out(2)" }, t); }
 
-// S1 : the hook, line by line, a blank sheet floating
-lines("#s1", .1, .38);
-tl.fromTo("#s1card", { y: 260, rotateX: 35, rotateZ: -8, opacity: 0, scale: .8 }, { y: 0, rotateX: 0, rotateZ: -3, opacity: 1, scale: 1, duration: .8, ease: E }, .15);
-tl.to("#s1card", { rotateZ: 3, y: -16, duration: 2.0, ease: "sine.inOut" }, .95);
-tl.to("#s1 .line:last-child span", { scale: 1.08, duration: .18, yoyo: true, repeat: 1, ease: "power2.out" }, 1.45);
-tl.to("#s1 .head", { y: -140, filter: "blur(18px)", opacity: 0, duration: .26, ease: P }, 3.04);
+// Voix : s1 0,30-3,09 · s2 3,91-6,03 · s3 6,59-8,70 · s4 9,51-11,18 · s5 11,94-13,54 · s6 14,08-16,32
+//        s7 16,91-18,82 · s8 19,64-21,18 · s9 22,02-24,12
 
-// S2 : the sheet turns into the club's crest
-lines("#s2", 3.32, .14);
-tl.fromTo("#s2flip", { rotateY: 0 }, { rotateY: 180, duration: .7, ease: "back.out(1.4)" }, 3.55);
-tl.fromTo("#s2wrap", { scale: 1 }, { scale: 1.12, duration: 1.4, ease: "power1.out" }, 3.6);
-flash(3.9);
-out("#s2", 5.14);
+// S1 : l'accroche, une feuille blanche = le club qu'on ne voit pas
+lines("#s1", .05, .22);
+tl.fromTo("#s1card", { y: 260, rotateX: 35, rotateZ: -8, opacity: 0, scale: .8 }, { y: 0, rotateX: 0, rotateZ: -3, opacity: 1, scale: 1, duration: .8, ease: E }, .2);
+tl.to("#s1card", { rotateZ: 3, y: -16, duration: 2.2, ease: "sine.inOut" }, 1.0);
+tl.to("#s1 .line:last-child span", { scale: 1.08, duration: .18, yoyo: true, repeat: 1, ease: "power2.out" }, 2.3);
+out("#s1 .head", 3.34);
 
-// S3 : 3 jerseys
-inn("#s3", 5.4);
-count("#s3num", 1, 3, 5.5, .9);
-tl.fromTo("#s3 .line>span", { yPercent: 115 }, { yPercent: 0, duration: .5, ease: E, stagger: .1 }, 5.5);
-tl.fromTo("#s3pill", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: .45, ease: "back.out(2)" }, 6.0);
-tl.fromTo("#s3a", { x: 900, rotate: 8 }, { x: 0, rotate: 0, duration: .6, ease: E }, 5.55);
-tl.fromTo("#s3b", { x: 1100, rotate: 8 }, { x: 0, rotate: 0, duration: .5, ease: E }, 7.1);
-tl.to("#s3a", { x: -500, scale: .85, opacity: 0, duration: .5, ease: "power2.inOut" }, 7.1);
-tl.fromTo("#s3b", { scale: 1 }, { scale: 1.05, duration: 1.2, ease: "none" }, 7.3);
-out("#s3", 8.34);
-
-// S4 : every visual of the season, ticked one by one
-inn("#s4", 8.6);
-lines("#s4", 8.62, .12);
-var chips = document.querySelectorAll("#s4 .c");
-chips.forEach(function (c) { c.insertAdjacentHTML("afterbegin", '<div class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>'); });
-var cards = document.querySelectorAll("#s4 .f");
+// S2 : il regarde ton image, puis maillots / publications / calendrier
+lines("#s2", 3.7, .3);
+tl.fromTo("#s2blank", { scale: .9, opacity: 0 }, { scale: 1, opacity: 1, duration: .4, ease: E }, 3.65);
+tl.fromTo("#s2blank img", { x: -40 }, { x: 40, duration: 2.8, ease: "sine.inOut" }, 3.7);
+document.querySelectorAll("#s2 .c").forEach(function (c) { c.insertAdjacentHTML("afterbegin", CHK); });
+var chips = document.querySelectorAll("#s2 .c"), cards = document.querySelectorAll("#s2 .f"), at = [6.55, 7.3, 8.05];
 for (var i = 0; i < cards.length; i++) {
-  var t = 8.85 + i * .5;
-  tl.fromTo(cards[i], { x: 760, rotateY: -38, filter: "blur(14px)", opacity: 0 }, { x: 0, rotateY: 0, filter: "blur(0px)", opacity: 1, duration: .38, ease: E }, t);
-  if (i < cards.length - 1) tl.to(cards[i], { x: -260, scale: .86, opacity: 0, filter: "blur(10px)", duration: .32, ease: "power2.in" }, t + .44);
-  tl.fromTo(chips[i], { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: .38, ease: "back.out(2.2)" }, t + .08);
+  tl.fromTo(cards[i], { x: 760, rotateY: -38, filter: "blur(14px)", opacity: 0 }, { x: 0, rotateY: 0, filter: "blur(0px)", opacity: 1, duration: .38, ease: E }, at[i]);
+  if (i < cards.length - 1) tl.to(cards[i], { x: -260, scale: .86, opacity: 0, filter: "blur(10px)", duration: .32, ease: "power2.in" }, at[i + 1]);
+  tl.fromTo(chips[i], { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: .38, ease: "back.out(2.2)" }, at[i] + .05);
 }
-tl.to("#s4 .f:last-child", { scale: 1.04, duration: .8, ease: "none" }, 11.6);
-out("#s4", 12.34);
+tl.to("#s2blank", { opacity: 0, duration: .2 }, 6.7);
+tl.to("#s2 .f:last-child", { scale: 1.04, duration: .8, ease: "none" }, 8.4);
+out("#s2", 9.04);
 
-// S5 : 10 templates fanning out
-inn("#s5", 12.6);
-count("#s5num", 0, 10, 12.65, 1.0);
-tl.fromTo("#s5 .line>span", { yPercent: 115 }, { yPercent: 0, duration: .5, ease: E, stagger: .1 }, 12.65);
-tl.fromTo("#s5p1", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: .42, ease: "back.out(2)" }, 13.1);
-tl.fromTo("#s5p2", { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: .42, ease: "back.out(2)" }, 13.45);
+// S3 : on crée tout ça, la feuille devient l'écusson
+inn("#s3", 9.3);
+lines("#s3", 9.32, .14);
+tl.fromTo("#s3flip", { rotateY: 0 }, { rotateY: 180, duration: .7, ease: "back.out(1.4)" }, 10.2);
+tl.fromTo("#s3wrap", { scale: 1 }, { scale: 1.12, duration: 1.4, ease: "power1.out" }, 10.25);
+flash(10.55);
+out("#s3", 11.54);
+
+// S4 : 3 maillots
+inn("#s4", 11.8);
+count("#s4num", 1, 3, 11.9, .8);
+tl.fromTo("#s4 .line>span", { yPercent: 115 }, { yPercent: 0, duration: .5, ease: E, stagger: .1 }, 11.9);
+pop("#s4pill", 12.6);
+tl.fromTo("#s4a", { x: 900, rotate: 8 }, { x: 0, rotate: 0, duration: .6, ease: E }, 11.95);
+tl.fromTo("#s4b", { x: 1100, rotate: 8 }, { x: 0, rotate: 0, duration: .5, ease: E }, 12.95);
+tl.to("#s4a", { x: -500, scale: .85, opacity: 0, duration: .5, ease: "power2.inOut" }, 12.95);
+out("#s4", 13.64);
+
+// S5 : 10 templates en éventail
+inn("#s5", 13.9);
+count("#s5num", 0, 10, 13.95, 1.0);
+tl.fromTo("#s5 .line>span", { yPercent: 115 }, { yPercent: 0, duration: .5, ease: E, stagger: .1 }, 13.95);
+pop("#s5p1", 15.1);
 var fan = document.querySelectorAll("#s5 .t");
 var fx = [-330, -165, 165, 330, 0], fr = [-16, -8, 8, 16, 0], fy = [70, 22, 22, 70, 0];
 for (var j = 0; j < fan.length; j++) {
-  tl.fromTo(fan[j], { y: 900, rotate: 0, x: 0 }, { y: 0, duration: .45, ease: E }, 12.75 + j * .07);
-  tl.to(fan[j], { x: fx[j], rotate: fr[j], y: fy[j], duration: .6, ease: "back.out(1.6)" }, 13.35);
+  tl.fromTo(fan[j], { y: 900, rotate: 0, x: 0 }, { y: 0, duration: .45, ease: E }, 14.05 + j * .07);
+  tl.to(fan[j], { x: fx[j], rotate: fr[j], y: fy[j], duration: .6, ease: "back.out(1.6)" }, 14.65);
 }
-tl.to("#s5 .t:last-child", { scale: 1.1, duration: 1.2, ease: "power1.out" }, 13.6);
-out("#s5", 15.34);
+tl.to("#s5 .t:last-child", { scale: 1.1, duration: 1.2, ease: "power1.out" }, 15.0);
+out("#s5", 16.44);
 
-// S6 : publish from the phone
-inn("#s6", 15.6);
-lines("#s6", 15.62, .14);
-tl.fromTo("#phone", { y: 700, rotate: 6 }, { y: 0, rotate: 0, duration: .65, ease: E }, 15.65);
-tl.fromTo("#cursor", { x: 300, y: 300, opacity: 0 }, { x: -260, y: -10, opacity: 1, duration: .8, ease: "power3.inOut" }, 16.2);
-tl.to("#cursor", { scale: .82, duration: .08, yoyo: true, repeat: 1 }, 17.0);
-tl.to("#pub", { scale: .94, duration: .08, yoyo: true, repeat: 1 }, 17.0);
-tl.fromTo("#ripple", { scale: .2, opacity: 1 }, { scale: 9, opacity: 0, duration: .55, ease: "power2.out" }, 17.02);
-tl.to("#ok", { opacity: 1, duration: .15 }, 17.12);
-tl.fromTo("#ok .chk", { scale: 0 }, { scale: 1, duration: .4, ease: "back.out(3)" }, 17.14);
-tl.to("#cursor", { x: -140, y: 220, opacity: 0, duration: .5, ease: "power2.in" }, 17.6);
-tl.to("#phone", { scale: 1.04, duration: 1.2, ease: "none" }, 17.2);
-out("#s6", 18.34);
+// S6 : 3 mois de calendrier, déjà prêts
+inn("#s6", 16.7);
+count("#s6num", 1, 3, 16.85, .8);
+tl.fromTo("#s6 .line>span", { yPercent: 115 }, { yPercent: 0, duration: .5, ease: E, stagger: .1 }, 16.85);
+tl.fromTo("#s6card", { y: 900, rotate: 6 }, { y: 0, rotate: 0, duration: .6, ease: E }, 16.95);
+pop("#s6pill", 18.05);
+tl.to("#s6card", { scale: 1.05, duration: 1.6, ease: "none" }, 17.6);
+out("#s6", 19.14);
 
-// S7 : call to action, Kubo waves
-inn("#s7", 18.6);
-lines("#s7", 18.62, .14);
-tl.fromTo("#kubo", { y: 700, rotate: -10 }, { y: 0, rotate: 0, duration: .7, ease: "back.out(1.5)" }, 18.75);
-tl.to("#kubo", { rotate: 4, duration: .35, yoyo: true, repeat: 3, ease: "sine.inOut" }, 19.45);
-tl.fromTo("#s7logo", { scale: .6, opacity: 0 }, { scale: 1, opacity: 1, duration: .5, ease: E }, 19.05);
-tl.fromTo("#cta", { scale: 0 }, { scale: 1, duration: .5, ease: "back.out(2)" }, 19.25);
-tl.to("#cta", { scale: 1.06, duration: .3, yoyo: true, repeat: 3, ease: "sine.inOut" }, 19.9);
-tl.fromTo("#url", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .4, ease: E }, 19.5);
-tl.to("#s7", { opacity: 0, duration: .3 }, 21.5);
+// S7 : toi, tu n'as plus qu'à publier
+inn("#s7", 19.4);
+lines("#s7", 19.45, .25);
+tl.fromTo("#phone", { y: 700, rotate: 6 }, { y: 0, rotate: 0, duration: .65, ease: E }, 19.5);
+tl.fromTo("#cursor", { x: 300, y: 300, opacity: 0 }, { x: -260, y: -10, opacity: 1, duration: .7, ease: "power3.inOut" }, 20.2);
+tl.to("#cursor", { scale: .82, duration: .08, yoyo: true, repeat: 1 }, 20.95);
+tl.to("#pub", { scale: .94, duration: .08, yoyo: true, repeat: 1 }, 20.95);
+tl.fromTo("#ripple", { scale: .2, opacity: 1 }, { scale: 9, opacity: 0, duration: .55, ease: "power2.out" }, 20.97);
+tl.to("#ok", { opacity: 1, duration: .15 }, 21.07);
+tl.fromTo("#ok .chk", { scale: 0 }, { scale: 1, duration: .4, ease: "back.out(3)" }, 21.09);
+tl.to("#cursor", { x: -140, y: 220, opacity: 0, duration: .4, ease: "power2.in" }, 21.3);
+out("#s7", 21.54);
 
-// S8 : Klubik logo on black
-tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 21.9);
-tl.to("#endlogo", { opacity: 0, duration: .5 }, 24.0);
-[["#s1",0,3.3],["#s2",3.3,2.1],["#s3",5.4,3.2],["#s4",8.6,4.0],["#s5",12.6,3.0],["#s6",15.6,3.0],["#s7",18.6,3.2]].forEach(function(c){ tl.fromTo(c[0],{scale:1},{scale:1.045,duration:c[2],ease:"none",immediateRender:false},c[1]); });
-tl.fromTo("#glass",{scale:1.12,x:-30},{scale:1.0,x:30,duration:21.8,ease:"none"},0);
+// S8 : commente SPONSOR, Kubo salue
+inn("#s8", 21.8);
+lines("#s8", 21.85, .2);
+tl.fromTo("#kubo", { y: 700, rotate: -10 }, { y: 0, rotate: 0, duration: .7, ease: "back.out(1.5)" }, 22.0);
+tl.to("#kubo", { rotate: 4, duration: .35, yoyo: true, repeat: 3, ease: "sine.inOut" }, 22.7);
+pop("#cta", 23.1);
+tl.to("#cta", { scale: 1.06, duration: .3, yoyo: true, repeat: 1, ease: "sine.inOut" }, 23.6);
+tl.fromTo("#s8logo", { scale: .6, opacity: 0 }, { scale: 1, opacity: 1, duration: .5, ease: E }, 23.4);
+tl.fromTo("#url", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .4, ease: E }, 23.6);
+tl.to("#s8", { opacity: 0, duration: .3 }, 24.3);
+
+// S9 : logo Klubik sur noir
+tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 24.7);
+tl.to("#endlogo", { opacity: 0, duration: .5 }, 27.0);
+[["#s1",0,3.6],["#s2",3.6,5.7],["#s3",9.3,2.5],["#s4",11.8,2.1],["#s5",13.9,2.8],["#s6",16.7,2.7],["#s7",19.4,2.4],["#s8",21.8,2.8]].forEach(function(c){ tl.fromTo(c[0],{scale:1},{scale:1.045,duration:c[2],ease:"none",immediateRender:false},c[1]); });
+tl.fromTo("#glass",{scale:1.12,x:-30},{scale:1.0,x:30,duration:24.6,ease:"none"},0);
 var nz=document.getElementById("noise");
-tl.to({},{duration:24.6,ease:"none",onUpdate:function(){var f=Math.floor(tl.time()*15);nz.style.backgroundPosition=((f*137)%512)+"px "+((f*271)%512)+"px";}},0);
+tl.to({},{duration:27.6,ease:"none",onUpdate:function(){var f=Math.floor(tl.time()*15);nz.style.backgroundPosition=((f*137)%512)+"px "+((f*271)%512)+"px";}},0);
 window.__timelines["main"] = tl;
 </script>
 </body>
