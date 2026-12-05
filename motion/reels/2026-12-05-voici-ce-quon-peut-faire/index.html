@@ -17,8 +17,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#fff}
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="13.51" data-width="1080" data-height="1920" data-fps="30">
-  <div id="s1" class="scene clip" data-start="0" data-duration="10.909" data-track-index="0" style="background:#fff">
+<div id="root" data-composition-id="main" data-start="0" data-duration="11.21" data-width="1080" data-height="1920" data-fps="30">
+  <div id="s1" class="scene clip" data-start="0" data-duration="8.609" data-track-index="0" style="background:#fff">
     <img id="i0" class="ph" src="assets/stgilles-3.webp" style="left:200px;top:120px;width:543px;height:678px;z-index:1" alt="">
     <img id="i1" class="ph" src="assets/jaisle-maillot.webp" style="left:361px;top:120px;width:675px;height:482px;z-index:2" alt="">
     <img id="i2" class="ph" src="assets/stetienne-victoire.webp" style="left:95px;top:120px;width:577px;height:721px;z-index:3" alt="">
@@ -55,7 +55,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#fff}
     <div class="w" style="top:1086px">PEUT</div>
     <div class="w" style="top:1254px">R&Eacute;ALISER</div>
   </div>
-  <div id="s2" class="scene clip" data-start="10.909" data-duration="2.6" data-track-index="1" style="background:#000">
+  <div id="s2" class="scene clip" data-start="8.609" data-duration="2.6" data-track-index="1" style="background:#000">
     <img id="endlogo" src="assets/logo-officiel.png" style="position:absolute;left:240px;top:880px;width:600px;opacity:0" alt="">
   </div>
 </div>
@@ -63,11 +63,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#fff}
 window.__timelines = window.__timelines || {};
 var tl = gsap.timeline({ paused: true });
 // Les réalisations apparaissent d'un coup, une par une, puis disparaissent dans le même ordre (comme l'exemple)
-var tin = [0.00,0.17,0.34,0.51,0.68,0.85,1.02,1.19,1.36,1.53,1.71,1.88,2.05,2.22,2.39,2.56,2.73,2.90,3.07,3.24,3.41,3.58,3.75,3.92,4.09,4.26,4.43,4.60,4.77,4.94], tout = [5.46,5.62,5.79,5.97,6.14,6.31,6.48,6.65,6.82,6.99,7.16,7.33,7.50,7.67,7.84,8.01,8.18,8.35,8.52,8.69,8.86,9.03,9.21,9.38,9.54,9.72,9.89,10.06,10.23,10.40];
+var tin = [0.00,0.02,0.15,0.23,0.34,0.42,0.52,0.61,0.71,0.88,1.00,1.15,1.29,1.37,1.45,1.54,1.63,1.73,1.83,1.94,2.05,2.17,2.31,2.44,2.59,2.75,2.93,3.11,3.32,3.54], tout = [3.79,3.79,3.79,3.79,4.06,4.06,4.06,4.06,4.37,4.37,4.37,4.37,4.71,4.71,4.71,4.71,5.10,5.10,5.10,5.54,5.54,5.54,6.07,6.07,6.07,6.68,6.68,6.68,7.37,7.37];
 tin.forEach(function(t, i) { tl.set("#i" + i, { opacity: 1 }, t); tl.set("#i" + i, { opacity: 0 }, tout[i]); });
-tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 11.01);
-tl.to("#endlogo", { opacity: 0, duration: .5 }, 12.91);
-tl.to({}, { duration: 13.51 }, 0);
+tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 8.71);
+tl.to("#endlogo", { opacity: 0, duration: .5 }, 10.61);
+tl.to({}, { duration: 11.21 }, 0);
 window.__timelines["main"] = tl;
 </script>
 </body>
