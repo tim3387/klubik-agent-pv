@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "4da555e6-f06a-4aa9-bce9-0e28d34c40d5",
-  "currentRevision": "22ed0c5c-8d80-432b-8195-a05a0f3c3083",
+  "currentRevision": "61f4692c-ab2a-4ccd-817e-de05811d3c8d",
   "pendingChanges": false,
   "files": {
     "assets/bg.jpg": {
@@ -113,8 +113,8 @@
       "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/c6/c6f4c56223cbadbb578b710a640222e19594f68231ed944084a504104db50210"
     },
     "index.html": {
-      "hash": "098448d122378a9f4b543f2b5c02ce1669a9730fae0fc5625a3dc19be7c71c53",
-      "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/09/098448d122378a9f4b543f2b5c02ce1669a9730fae0fc5625a3dc19be7c71c53"
+      "hash": "dc622dbbfa1333f0df7e607cf2a9af9229951d03ecc19345867887cec40166b3",
+      "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/dc/dc622dbbfa1333f0df7e607cf2a9af9229951d03ecc19345867887cec40166b3"
     },
     "assets/jaisle-maillot-dos.webp": {
       "hash": "c017c4883a100e696c7ff4b0a966de575f31ed83db1446c67595c6d90c1c2234",
@@ -127,6 +127,10 @@
     "assets/stgilles-jourdematch.webp": {
       "hash": "df97b04987f2f76e891d339aaf35c89b0e355b618a2800e7bce4f3412c60f391",
       "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/df/df97b04987f2f76e891d339aaf35c89b0e355b618a2800e7bce4f3412c60f391"
+    },
+    "assets/stgilles-jourdematch-2.webp": {
+      "hash": "890db519119f48c43df01850ddaab93f2d45390e60327f3040d131fd61c6eafc",
+      "content": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/89/890db519119f48c43df01850ddaab93f2d45390e60327f3040d131fd61c6eafc"
     }
   },
   "revisions": {
@@ -205,6 +209,25 @@
           "after": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/09/098448d122378a9f4b543f2b5c02ce1669a9730fae0fc5625a3dc19be7c71c53"
         }
       }
+    },
+    "61f4692c-ab2a-4ccd-817e-de05811d3c8d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796483580896,
+      "endedAt": 1796483580908,
+      "files": {
+        "assets/stgilles-jourdematch-2.webp": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/89/890db519119f48c43df01850ddaab93f2d45390e60327f3040d131fd61c6eafc"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/09/098448d122378a9f4b543f2b5c02ce1669a9730fae0fc5625a3dc19be7c71c53",
+          "after": "/root/.cache/hyperframes/history/4da555e6-f06a-4aa9-bce9-0e28d34c40d5/blobs/dc/dc622dbbfa1333f0df7e607cf2a9af9229951d03ecc19345867887cec40166b3"
+        }
+      }
     }
   },
   "checks": {
@@ -219,15 +242,15 @@
   },
   "renders": {
     "latest": {
-      "id": "2d61b67a-78c6-43a1-897d-ce9634203837",
-      "completedAt": 1796401692767,
-      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/sponsor-v5.mp4",
+      "id": "faedb709-498c-4b60-8660-cc02b99b8e53",
+      "completedAt": 1796483737700,
+      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/sponsor-v7-muet.mp4",
       "status": "completed",
-      "revision": "22ed0c5c-8d80-432b-8195-a05a0f3c3083"
+      "revision": "61f4692c-ab2a-4ccd-817e-de05811d3c8d"
     },
     "retainedRevisions": [
-      "22ed0c5c-8d80-432b-8195-a05a0f3c3083",
-      "db871996-cef8-4213-bbed-4c94f0cfc87c"
+      "61f4692c-ab2a-4ccd-817e-de05811d3c8d",
+      "22ed0c5c-8d80-432b-8195-a05a0f3c3083"
     ]
   },
   "pendingArtifactCleanup": []
