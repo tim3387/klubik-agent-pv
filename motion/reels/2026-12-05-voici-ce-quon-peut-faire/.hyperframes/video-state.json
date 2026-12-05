@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b",
-  "currentRevision": "594ecdbb-0d0f-4e4b-94f9-457b40223a18",
+  "currentRevision": "1b212d19-5667-4fcd-aa9a-af1d2ccdc49e",
   "pendingChanges": false,
   "files": {
     "assets/canva-1.webp": {
@@ -141,8 +141,8 @@
       "content": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/7f/7f451f72796ddb56bcd56778f2315ca8b72fcaa2e3abaf0aae00ce6e4d46eb16"
     },
     "index.html": {
-      "hash": "6897e13c41fa54ef45d36f5419f34838e7a0a3a775a784725641c520fb12f986",
-      "content": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/68/6897e13c41fa54ef45d36f5419f34838e7a0a3a775a784725641c520fb12f986"
+      "hash": "c4cc366affb4124803e95066750153fb15bd7442a79ca71fb87af08cdff6be17",
+      "content": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/c4/c4cc366affb4124803e95066750153fb15bd7442a79ca71fb87af08cdff6be17"
     }
   },
   "revisions": {
@@ -175,6 +175,36 @@
           "after": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/68/6897e13c41fa54ef45d36f5419f34838e7a0a3a775a784725641c520fb12f986"
         }
       }
+    },
+    "ee73b043-d28f-4961-ba6e-a60b9bb2a2d1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796484533027,
+      "endedAt": 1796484533028,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/68/6897e13c41fa54ef45d36f5419f34838e7a0a3a775a784725641c520fb12f986",
+          "after": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/a8/a83cc3f7736bce900d3ae9507a7cbf2378afeeb0e99bc65ad9ee9d25fd4d0661"
+        }
+      }
+    },
+    "1b212d19-5667-4fcd-aa9a-af1d2ccdc49e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796484564150,
+      "endedAt": 1796484564151,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/a8/a83cc3f7736bce900d3ae9507a7cbf2378afeeb0e99bc65ad9ee9d25fd4d0661",
+          "after": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/c4/c4cc366affb4124803e95066750153fb15bd7442a79ca71fb87af08cdff6be17"
+        }
+      }
     }
   },
   "checks": {
@@ -189,15 +219,15 @@
   },
   "renders": {
     "latest": {
-      "id": "079a51ef-5c74-48f0-8ee3-b1cab6c9154c",
-      "completedAt": 1796484372022,
-      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/voici-v3-muet.mp4",
+      "id": "edf1146c-e9a0-40a0-ac99-e07c5000a1bf",
+      "completedAt": 1796484600804,
+      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/voici-lent.mp4",
       "status": "completed",
-      "revision": "594ecdbb-0d0f-4e4b-94f9-457b40223a18"
+      "revision": "1b212d19-5667-4fcd-aa9a-af1d2ccdc49e"
     },
     "retainedRevisions": [
-      "594ecdbb-0d0f-4e4b-94f9-457b40223a18",
-      "459338d5-8eee-4044-a3f0-809f47c18679"
+      "1b212d19-5667-4fcd-aa9a-af1d2ccdc49e",
+      "ee73b043-d28f-4961-ba6e-a60b9bb2a2d1"
     ]
   },
   "pendingArtifactCleanup": []
