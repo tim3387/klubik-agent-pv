@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b",
-  "currentRevision": "15295f8f-f382-476a-80c2-5fc1a2a396e1",
+  "currentRevision": "0826d7e8-aab1-412f-8f4c-009bd20c25bb",
   "pendingChanges": false,
   "files": {
     "assets/canva-1.webp": {
@@ -141,8 +141,8 @@
       "content": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/7f/7f451f72796ddb56bcd56778f2315ca8b72fcaa2e3abaf0aae00ce6e4d46eb16"
     },
     "index.html": {
-      "hash": "e528178a366e039b5eb4815f59325932971df9c79712f033cb125825dfccdfa0",
-      "content": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/e5/e528178a366e039b5eb4815f59325932971df9c79712f033cb125825dfccdfa0"
+      "hash": "b37372d9e3a1633815f85454ec58197200ef6d8f99d9885f9b643bcd60952ebb",
+      "content": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/b3/b37372d9e3a1633815f85454ec58197200ef6d8f99d9885f9b643bcd60952ebb"
     }
   },
   "revisions": {
@@ -235,6 +235,51 @@
           "after": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/e5/e528178a366e039b5eb4815f59325932971df9c79712f033cb125825dfccdfa0"
         }
       }
+    },
+    "23306b34-2b39-4d5c-862f-239f97bdcc8c": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796486626650,
+      "endedAt": 1796486626651,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/e5/e528178a366e039b5eb4815f59325932971df9c79712f033cb125825dfccdfa0",
+          "after": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/07/07702b1a1bc9b712e6e080b06058563c7aa00e44641c8e2fcb62057fbce5d1c2"
+        }
+      }
+    },
+    "77ee288e-6f52-4705-9997-76b2042eeae7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796486658494,
+      "endedAt": 1796486658495,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/07/07702b1a1bc9b712e6e080b06058563c7aa00e44641c8e2fcb62057fbce5d1c2",
+          "after": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/f1/f1e27e7150635676c12769feedfb9e26712a2e075523ebf912a1f1dcc843241d"
+        }
+      }
+    },
+    "0826d7e8-aab1-412f-8f4c-009bd20c25bb": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796486693093,
+      "endedAt": 1796486693094,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/f1/f1e27e7150635676c12769feedfb9e26712a2e075523ebf912a1f1dcc843241d",
+          "after": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/b3/b37372d9e3a1633815f85454ec58197200ef6d8f99d9885f9b643bcd60952ebb"
+        }
+      }
     }
   },
   "checks": {
@@ -249,15 +294,15 @@
   },
   "renders": {
     "latest": {
-      "id": "0c9f1943-abe7-461b-ad6a-c151ac436149",
-      "completedAt": 1796485590684,
-      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/voici-v5.mp4",
+      "id": "0946be61-ef45-491b-9954-147e61086aae",
+      "completedAt": 1796486724347,
+      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/mixkit2/v-719.mp4",
       "status": "completed",
-      "revision": "15295f8f-f382-476a-80c2-5fc1a2a396e1"
+      "revision": "0826d7e8-aab1-412f-8f4c-009bd20c25bb"
     },
     "retainedRevisions": [
-      "15295f8f-f382-476a-80c2-5fc1a2a396e1",
-      "484f8357-9308-4dff-9fbe-4d9fccc56f10"
+      "0826d7e8-aab1-412f-8f4c-009bd20c25bb",
+      "77ee288e-6f52-4705-9997-76b2042eeae7"
     ]
   },
   "pendingArtifactCleanup": []
