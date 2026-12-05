@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b",
-  "currentRevision": "459338d5-8eee-4044-a3f0-809f47c18679",
+  "currentRevision": "594ecdbb-0d0f-4e4b-94f9-457b40223a18",
   "pendingChanges": false,
   "files": {
     "assets/canva-1.webp": {
@@ -141,8 +141,8 @@
       "content": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/7f/7f451f72796ddb56bcd56778f2315ca8b72fcaa2e3abaf0aae00ce6e4d46eb16"
     },
     "index.html": {
-      "hash": "54f7a933c96aa97fbfec15ce2239cabc7a04bf847ead98c991b2f70f7426ea3d",
-      "content": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/54/54f7a933c96aa97fbfec15ce2239cabc7a04bf847ead98c991b2f70f7426ea3d"
+      "hash": "6897e13c41fa54ef45d36f5419f34838e7a0a3a775a784725641c520fb12f986",
+      "content": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/68/6897e13c41fa54ef45d36f5419f34838e7a0a3a775a784725641c520fb12f986"
     }
   },
   "revisions": {
@@ -160,6 +160,21 @@
           "after": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/54/54f7a933c96aa97fbfec15ce2239cabc7a04bf847ead98c991b2f70f7426ea3d"
         }
       }
+    },
+    "594ecdbb-0d0f-4e4b-94f9-457b40223a18": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796484333953,
+      "endedAt": 1796484333954,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/54/54f7a933c96aa97fbfec15ce2239cabc7a04bf847ead98c991b2f70f7426ea3d",
+          "after": "/root/.cache/hyperframes/history/abcdf9fe-f6bf-4f34-947e-ba6cfaa0ba7b/blobs/68/6897e13c41fa54ef45d36f5419f34838e7a0a3a775a784725641c520fb12f986"
+        }
+      }
     }
   },
   "checks": {
@@ -174,13 +189,14 @@
   },
   "renders": {
     "latest": {
-      "id": "b49dcc73-0971-4a14-b14f-9b55f24378a4",
-      "completedAt": 1796484166816,
-      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/voici-v2-muet.mp4",
+      "id": "079a51ef-5c74-48f0-8ee3-b1cab6c9154c",
+      "completedAt": 1796484372022,
+      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/voici-v3-muet.mp4",
       "status": "completed",
-      "revision": "459338d5-8eee-4044-a3f0-809f47c18679"
+      "revision": "594ecdbb-0d0f-4e4b-94f9-457b40223a18"
     },
     "retainedRevisions": [
+      "594ecdbb-0d0f-4e4b-94f9-457b40223a18",
       "459338d5-8eee-4044-a3f0-809f47c18679"
     ]
   },
