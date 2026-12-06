@@ -28,8 +28,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="13.9" data-width="1080" data-height="1920" data-fps="30">
-  <div id="s1" class="scene clip" data-start="0" data-duration="11.3" data-track-index="0">
+<div id="root" data-composition-id="main" data-start="0" data-duration="13.386" data-width="1080" data-height="1920" data-fps="30">
+  <div id="s1" class="scene clip" data-start="0" data-duration="10.786" data-track-index="0">
     <img id="toplogo" src="assets/logo-officiel.png" alt="">
     <div id="dark" class="layer">
       <div id="d1" class="msg">Besoin de<br>maillots&nbsp;?</div>
@@ -43,7 +43,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
     <div class="foot" id="f2">Pour les clubs amateurs</div>
     <div id="arm"><div id="string"></div><div id="badge"><img src="assets/k-mark.png" alt=""></div></div>
   </div>
-  <div id="s2" class="scene clip" data-start="11.3" data-duration="2.6" data-track-index="1" style="background:#000">
+  <div id="s2" class="scene clip" data-start="10.786" data-duration="2.6" data-track-index="1" style="background:#000">
     <img id="endlogo" src="assets/logo-officiel.png" style="position:absolute;left:240px;top:880px;width:600px;opacity:0" alt="">
   </div>
 </div>
@@ -52,7 +52,7 @@ window.__timelines = window.__timelines || {};
 var tl = gsap.timeline({ paused: true });
 // Pendule : pivot au-dessus de l'image, une oscillation complète toutes les 2,4 s (comme l'exemple).
 // Le fil sert de rideau : à gauche « On en parle ! », à droite « Besoin d'un logo ? ».
-var PX = 540, PY = -760, A = 14.5 * Math.PI / 180, T = 2.4;
+var PX = 540, PY = -760, A = 14.5 * Math.PI / 180, T = 2.2857;
 var arm = document.getElementById("arm"), blue = document.getElementById("blue"), dark = document.getElementById("dark");
 function pose(t) {
   var th = -A * Math.cos(2 * Math.PI * t / T);          // négatif = à gauche
@@ -65,13 +65,13 @@ var o = { t: 0 };
 pose(0);
 // 5 allers-retours : la question change quand le pendule est tout à droite (elle est alors cachée).
 // Il s'arrête tout à droite sur « On en parle ! » (10,8 s), puis le logo.
-tl.to(o, { t: 10.8, duration: 10.8, ease: "none", onUpdate: function () { pose(o.t); } }, 0);
-[1.2, 3.6, 6.0, 8.4].forEach(function (t, i) {
+tl.to(o, { t: 10.286, duration: 10.286, ease: "none", onUpdate: function () { pose(o.t); } }, 0);
+[1.143, 3.429, 5.714, 8.000].forEach(function (t, i) {
   tl.set("#d" + (i + 1), { opacity: 0 }, t);
   tl.set("#d" + (i + 2), { opacity: 1 }, t);
 });
-tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 11.4);
-tl.to("#endlogo", { opacity: 0, duration: .5 }, 13.3);
+tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 10.886);
+tl.to("#endlogo", { opacity: 0, duration: .5 }, 12.786);
 window.__timelines["main"] = tl;
 </script>
 </body>
