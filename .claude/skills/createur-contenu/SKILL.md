@@ -185,6 +185,11 @@ Le mixage se fait dans le bac à sable Higgsfield : écris un petit script qui p
 4. Range le réel validé dans `motion/reels/<date>-<nom>/` (HTML et visuels, sans le MP4) et fais un commit « Réel : <titre> ».
 5. Si Timothé exprime une préférence nouvelle (« je veux toujours le logo en haut »), ajoute-la à ce fichier.
 
+### Préférences de Timothé
+- **Temps de lecture** : il doit pouvoir lire chaque texte sans revenir en arrière. Compte au moins 1,3 s par élément d'une liste, et 0,8 s pour un mot-clé ou la phrase d'accroche. Le dernier élément avant une transition garde ce temps (piège : il se fait couper par la transition).
+- Il préfère une liste courte et lisible (4 éléments) à une liste longue et rapide. Pour raccourcir, enlève des éléments plutôt que d'accélérer.
+- Une intro en mots isolés (« TON / CLUB / MÉRITE… ») peut rester rapide, environ 0,6 s par mot.
+
 ## 7. Aller plus loin (guides)
 - `docs/guides/checklist-reel.md` : les questions à poser avant de construire (objectif, cible, hook, structure d'un réel de vente).
 - `docs/guides/montage-hyperframes-video-use.md` : HyperFrames, son catalogue de blocs (`npx hyperframes add <nom>`) et Video-Use (option pour dégrossir de longs rushes ; demande une clé ElevenLabs, non testé ici).
@@ -192,7 +197,8 @@ Le mixage se fait dans le bac à sable Higgsfield : écris un petit script qui p
 - `docs/guides/clone-heygen-elevenlabs.md` : option pour que Timothé produise sans se filmer.
 
 ## 8. Contrôle avant de livrer
-- [ ] Chaque texte est lisible (36 px au moins), sans faute, noms de clubs bien écrits.
+- [ ] Chaque texte est lisible (36 px au moins) et reste assez longtemps à l'écran (voir les préférences de Timothé), sans faute, noms de clubs bien écrits.
+- [ ] Seules les couleurs de la charte (pas de bleu nuit).
 - [ ] Aucun chiffre inventé, aucun prix, aucun nom d'outil.
 - [ ] Le rythme est tenu, aucune scène vide ou blanche.
 - [ ] Les visuels générés sont fidèles aux originaux.
