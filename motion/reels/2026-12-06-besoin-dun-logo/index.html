@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Klubik - Besoin d'un logo ? On en parle !</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:M;font-weight:700;src:url(assets/montserrat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:M;font-weight:800;src:url(assets/montserrat-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:M;font-weight:900;src:url(assets/montserrat-latin-900-normal.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F2F4F9;font-family:M,sans-serif}
+.scene{position:absolute;inset:0;overflow:hidden}
+.layer{position:absolute;inset:0}
+.msg{position:absolute;left:0;right:0;top:672px;text-align:center;font-weight:900;font-size:92px;line-height:.98;letter-spacing:-.03em;text-transform:uppercase}
+#dark .msg{color:#081236}
+#blue .msg{color:#1353F4}
+#arm{position:absolute;left:540px;top:-760px;width:0;height:0;filter:drop-shadow(14px 18px 14px rgba(8,18,54,.22))}
+#string{position:absolute;left:-4px;top:0;width:8px;height:1672px;background:#081236;border-radius:4px}
+#badge{position:absolute;left:-98px;top:1662px;width:196px;height:196px;border-radius:48px;background:#1353F4;display:grid;place-items:center;box-shadow:inset 0 -8px 0 rgba(0,0,0,.12)}
+#badge img{width:138px}
+#toplogo{position:absolute;left:390px;top:200px;width:300px}
+.foot{position:absolute;left:0;right:0;text-align:center}
+#f1{top:1590px;font-weight:800;font-size:32px;letter-spacing:.14em;color:#081236}
+#f2{top:1642px;font-weight:700;font-size:32px;color:#1353F4}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.6" data-width="1080" data-height="1920" data-fps="30">
+  <div id="s1" class="scene clip" data-start="0" data-duration="12" data-track-index="0">
+    <img id="toplogo" src="assets/logo-officiel.png" alt="">
+    <div id="dark" class="layer"><div class="msg">Besoin d&rsquo;un<br>logo&nbsp;?</div></div>
+    <div id="blue" class="layer"><div class="msg">On en<br>parle&nbsp;!</div></div>
+    <div class="foot" id="f1">LOGOS &middot; MAILLOTS &middot; R&Eacute;SEAUX SOCIAUX</div>
+    <div class="foot" id="f2">Pour les clubs amateurs</div>
+    <div id="arm"><div id="string"></div><div id="badge"><img src="assets/k-mark.png" alt=""></div></div>
+  </div>
+  <div id="s2" class="scene clip" data-start="12" data-duration="2.6" data-track-index="1" style="background:#000">
+    <img id="endlogo" src="assets/logo-officiel.png" style="position:absolute;left:240px;top:880px;width:600px;opacity:0" alt="">
+  </div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+// Pendule : pivot au-dessus de l'image, une oscillation complète toutes les 2,4 s (comme l'exemple).
+// Le fil sert de rideau : à gauche « On en parle ! », à droite « Besoin d'un logo ? ».
+var PX = 540, PY = -760, A = 14.5 * Math.PI / 180, T = 2.4;
+var arm = document.getElementById("arm"), blue = document.getElementById("blue"), dark = document.getElementById("dark");
+function pose(t) {
+  var th = -A * Math.cos(2 * Math.PI * t / T);          // négatif = à gauche
+  arm.style.transform = "rotate(" + (-th * 180 / Math.PI) + "deg)";
+  var k = Math.tan(th), xt = PX + k * (0 - PY), xb = PX + k * (1920 - PY);
+  blue.style.clipPath = "polygon(0 0," + xt + "px 0," + xb + "px 1920px,0 1920px)";
+  dark.style.clipPath = "polygon(" + xt + "px 0,1080px 0,1080px 1920px," + xb + "px 1920px)";
+}
+var o = { t: 0 };
+pose(0);
+tl.to(o, { t: 12, duration: 12, ease: "none", onUpdate: function () { pose(o.t); } }, 0);
+tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 12.1);
+tl.to("#endlogo", { opacity: 0, duration: .5 }, 14.0);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
