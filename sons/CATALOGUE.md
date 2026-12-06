@@ -7,7 +7,7 @@ Catégories : `musiques/` (fonds musicaux libres de droits), `interface/` (whoos
 | Fichier | Catégorie | Moment du réel | Prompt ou source | Durée |
 |---|---|---|---|---|
 | `musiques/like-a-loop-machine.mp3` | musiques | Fond électro rythmé, 105 battements par minute (une mesure = 2,29 s). Utilisé : réel pendule « Besoin de… ? On en parle ! » | Mixkit (id 876), Michael Ramir C., licence Mixkit Stock Music Free : usage commercial, sans mention | 2 min 09 |
-| `musiques/motivating-mornings.mp3` | musiques | Fond sous une voix, positif. Utilisé : réel sponsor (−18 dB sous la voix) | Mixkit (id 33), licence Mixkit Stock Music Free : usage commercial, sans mention | 1 min 36 |
+| `musiques/motivating-mornings.mp3` | musiques | Fond sous une voix, positif. Utilisé : réel sponsor (−18 dB sous la voix), réel « Tes réseaux sont à l'arrêt ? » (seule, sans voix) | Mixkit (id 33), licence Mixkit Stock Music Free : usage commercial, sans mention | 1 min 36 |
 
 ## En attendant : les sons libres de droits de Higgsfield
 | Moment | Fichier (bac à sable Higgsfield, `sfx_lib/`) |
