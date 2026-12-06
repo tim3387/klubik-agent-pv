@@ -189,7 +189,7 @@ Le mixage se fait dans le bac à sable Higgsfield : écris un petit script qui p
 - **Temps de lecture** : il doit pouvoir lire chaque texte sans revenir en arrière. Compte au moins 1,3 s par élément d'une liste, et 0,8 s pour un mot-clé ou la phrase d'accroche. Le dernier élément avant une transition garde ce temps (piège : il se fait couper par la transition).
 - Il préfère une liste courte et lisible (4 éléments) à une liste longue et rapide. Pour raccourcir, enlève des éléments plutôt que d'accélérer.
 - Une intro en mots isolés (« TON / CLUB / MÉRITE… ») peut rester rapide, environ 0,6 s par mot.
-- **Légendes Instagram** : toujours dans un bloc de code (il la copie d'un geste sur son téléphone), au format : accroche, 1 à 2 lignes, liste avec ✅, une phrase de chute, appel à l'action 👉, hashtags. Les remarques vont en dehors du bloc.
+- **Légendes Instagram** : toujours dans un bloc de code (il la copie d'un geste sur son téléphone), au format : accroche, 1 à 2 lignes, liste avec ✅, une phrase de chute, appel à l'action 👉, 5 hashtags maximum. Les remarques vont en dehors du bloc.
 
 ## 7. Aller plus loin (guides)
 - `docs/guides/checklist-reel.md` : les questions à poser avant de construire (objectif, cible, hook, structure d'un réel de vente).
