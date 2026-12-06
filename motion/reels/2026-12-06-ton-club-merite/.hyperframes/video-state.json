@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "c5b11bc7-b972-424b-9fe0-4d9daffd5ed7",
-  "currentRevision": null,
+  "currentRevision": "16f2b013-7342-4b86-ad44-dade66018e2b",
   "pendingChanges": false,
   "files": {
     "assets/gsap.min.js": {
@@ -33,11 +33,27 @@
       "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/de/de2f4041e7ef84f418bd0144484e521e8df849aff47762230c981704b9661877"
     },
     "index.html": {
-      "hash": "63b7036aae454c8bbd96af45b39971b57f26b53c6e49575b483c59bd14d339b9",
-      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/63/63b7036aae454c8bbd96af45b39971b57f26b53c6e49575b483c59bd14d339b9"
+      "hash": "3ab52a61c419a5b3193c0ff78af5c3c9ab0eecaee4fdab6f3e2ba93e2f574e57",
+      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/3a/3ab52a61c419a5b3193c0ff78af5c3c9ab0eecaee4fdab6f3e2ba93e2f574e57"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "16f2b013-7342-4b86-ad44-dade66018e2b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796575423683,
+      "endedAt": 1796575423684,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/63/63b7036aae454c8bbd96af45b39971b57f26b53c6e49575b483c59bd14d339b9",
+          "after": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/3a/3ab52a61c419a5b3193c0ff78af5c3c9ab0eecaee4fdab6f3e2ba93e2f574e57"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -50,13 +66,15 @@
   },
   "renders": {
     "latest": {
-      "id": "9be002a3-6929-4831-b8c5-5ea8cf2b5c92",
-      "completedAt": 1796575313573,
-      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/club-muet.mp4",
+      "id": "308b0740-5e17-41f1-9471-05d866ef35b6",
+      "completedAt": 1796575466151,
+      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/club2-muet.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "16f2b013-7342-4b86-ad44-dade66018e2b"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "16f2b013-7342-4b86-ad44-dade66018e2b"
+    ]
   },
   "pendingArtifactCleanup": []
 }
