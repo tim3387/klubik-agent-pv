@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "17b3cead-d4ad-46dc-997c-e524baef26df",
-  "currentRevision": "6cf48ded-f007-49c5-bd45-a9e7be719789",
+  "currentRevision": "2eeb6d92-68cb-4e90-8ee5-32d4c301aa18",
   "pendingChanges": false,
   "files": {
     "assets/canva-1.webp": {
@@ -25,12 +25,12 @@
       "content": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/6a/6a107ffbb066065160c14219051d189ec4d1a5a1942cdcf3ea0079a9a5900b6c"
     },
     "assets/ecusson-jaisle.png": {
-      "hash": "8ddceca75885c2b834518088e85f2d61140f7b35ad758bd87e8794ff4704b083",
-      "content": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/8d/8ddceca75885c2b834518088e85f2d61140f7b35ad758bd87e8794ff4704b083"
+      "hash": "6aa3d24b4bdf180ceb1dd7b65bc2e0746515850aa53227fe038a69a763486b7c",
+      "content": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/6a/6aa3d24b4bdf180ceb1dd7b65bc2e0746515850aa53227fe038a69a763486b7c"
     },
     "assets/ecusson-stgilles.png": {
-      "hash": "a03fefaca262a5923c1f7b3f6d1241b6c99017c321e7fb28dd21bbd9c740abfd",
-      "content": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/a0/a03fefaca262a5923c1f7b3f6d1241b6c99017c321e7fb28dd21bbd9c740abfd"
+      "hash": "60f5508f36b064810e782791550593c82dfa956107af460cd6658be38ae73d35",
+      "content": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/60/60f5508f36b064810e782791550593c82dfa956107af460cd6658be38ae73d35"
     },
     "assets/gsap.min.js": {
       "hash": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
@@ -133,8 +133,8 @@
       "content": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/7f/7f451f72796ddb56bcd56778f2315ca8b72fcaa2e3abaf0aae00ce6e4d46eb16"
     },
     "index.html": {
-      "hash": "bdd9d8f8ba0eb23c23bd25455397fe08710045f5d8869bcc225ed5477729ce77",
-      "content": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/bd/bdd9d8f8ba0eb23c23bd25455397fe08710045f5d8869bcc225ed5477729ce77"
+      "hash": "b8af6411eaf5351eedcd2c4f234744a98e32a98cbb60f4b35405913c715a7e33",
+      "content": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/b8/b8af6411eaf5351eedcd2c4f234744a98e32a98cbb60f4b35405913c715a7e33"
     }
   },
   "revisions": {
@@ -152,6 +152,29 @@
           "after": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/bd/bdd9d8f8ba0eb23c23bd25455397fe08710045f5d8869bcc225ed5477729ce77"
         }
       }
+    },
+    "2eeb6d92-68cb-4e90-8ee5-32d4c301aa18": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796582037348,
+      "endedAt": 1796582037362,
+      "files": {
+        "assets/ecusson-jaisle.png": {
+          "before": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/8d/8ddceca75885c2b834518088e85f2d61140f7b35ad758bd87e8794ff4704b083",
+          "after": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/6a/6aa3d24b4bdf180ceb1dd7b65bc2e0746515850aa53227fe038a69a763486b7c"
+        },
+        "assets/ecusson-stgilles.png": {
+          "before": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/a0/a03fefaca262a5923c1f7b3f6d1241b6c99017c321e7fb28dd21bbd9c740abfd",
+          "after": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/60/60f5508f36b064810e782791550593c82dfa956107af460cd6658be38ae73d35"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/bd/bdd9d8f8ba0eb23c23bd25455397fe08710045f5d8869bcc225ed5477729ce77",
+          "after": "/root/.cache/hyperframes/history/17b3cead-d4ad-46dc-997c-e524baef26df/blobs/b8/b8af6411eaf5351eedcd2c4f234744a98e32a98cbb60f4b35405913c715a7e33"
+        }
+      }
     }
   },
   "checks": {
@@ -166,13 +189,14 @@
   },
   "renders": {
     "latest": {
-      "id": "5f381bab-4441-495d-87c4-93b476370d62",
-      "completedAt": 1796580581484,
-      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/reseaux-muet.mp4",
+      "id": "6fbf8298-4983-44ad-a073-aaebb87a7c3a",
+      "completedAt": 1796582079302,
+      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/reseaux-muet2.mp4",
       "status": "completed",
-      "revision": "6cf48ded-f007-49c5-bd45-a9e7be719789"
+      "revision": "2eeb6d92-68cb-4e90-8ee5-32d4c301aa18"
     },
     "retainedRevisions": [
+      "2eeb6d92-68cb-4e90-8ee5-32d4c301aa18",
       "6cf48ded-f007-49c5-bd45-a9e7be719789"
     ]
   },

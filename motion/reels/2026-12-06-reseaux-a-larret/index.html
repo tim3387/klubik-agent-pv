@@ -37,7 +37,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF3FF}
 .lbl{font-weight:900;text-transform:uppercase;letter-spacing:-.03em;font-size:72px;line-height:1}
 .tile{position:absolute;top:470px;width:150px;height:150px;border-radius:40px;background:#fff;box-shadow:0 20px 44px -14px rgba(10,10,10,.3);display:grid;place-items:center;opacity:0}
 .tile svg{width:84px;height:84px}
-.crest{position:absolute;top:780px;width:440px;height:440px;border-radius:50%;background:#fff;box-shadow:0 50px 90px -30px rgba(10,10,10,.35);display:grid;place-items:center;opacity:0}
+.crest{position:absolute;top:780px;width:440px;height:440px;border-radius:50%;overflow:hidden;background:#fff;box-shadow:0 50px 90px -30px rgba(10,10,10,.35);display:grid;place-items:center;opacity:0}
 .cname{position:absolute;top:1270px;width:440px;text-align:center;font-weight:800;font-size:34px;letter-spacing:.06em;text-transform:uppercase;opacity:0}
 .flash{position:absolute;inset:0;background:#1353F4;opacity:0}
 </style>
@@ -121,8 +121,8 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF3FF}
       <span class="ln"><span class="w" style="font-size:96px">Ils nous font</span></span>
       <span class="ln"><span class="w blue" style="font-size:96px">confiance</span></span>
     </div>
-    <div class="crest" id="cr1" style="left:80px"><img src="assets/ecusson-jaisle.png" style="width:340px" alt=""></div>
-    <div class="crest" id="cr2" style="left:560px"><img src="assets/ecusson-stgilles.png" style="width:320px" alt=""></div>
+    <div class="crest" id="cr1" style="left:80px"><img src="assets/ecusson-jaisle.png" style="width:330px" alt=""></div>
+    <div class="crest" id="cr2" style="left:560px"><img src="assets/ecusson-stgilles.png" style="width:300px" alt=""></div>
     <div class="cname" id="nm1" style="left:80px">JA Isle Handball</div>
     <div class="cname" id="nm2" style="left:560px">Saint-Gilles HBC</div>
   </div>
@@ -132,14 +132,15 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF3FF}
     <div class="head" style="top:250px"><span class="ln"><span class="w">On en</span> <span class="w blue">parle ?</span></span></div>
     <div id="phone2" class="phone" style="top:560px">
       <div class="notch"></div>
-      <div class="screen" style="background:#EEF3FF">
-        <div style="height:140px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:20px;background:#fff;border-bottom:1px solid #E3E8F4"><div style="background:#EEF3FF;border-radius:16px;padding:10px 36px;font-weight:700;font-size:24px;color:#6B7280">klubik.pro</div></div>
-        <div style="padding:46px 34px 0"><img src="assets/logo-officiel.png" style="width:210px" alt=""></div>
-        <div style="padding:34px 34px 0;font-weight:900;font-size:50px;line-height:1.02;text-transform:uppercase;letter-spacing:-.03em">Une image <span class="blue">plus pro</span> pour ton club.</div>
-        <div style="margin:34px;height:430px;border-radius:24px;overflow:hidden"><img src="assets/jaisle-maillot.webp" style="width:100%;height:100%;object-fit:cover" alt=""></div>
-        <div id="btn" style="position:absolute;left:34px;right:34px;bottom:44px;height:96px;border-radius:24px;background:#1353F4;color:#fff;display:grid;place-items:center;font-weight:800;font-size:34px">Prendre contact</div>
-        <div id="btn2" style="position:absolute;left:34px;right:34px;bottom:44px;height:96px;border-radius:24px;background:#0A0A0A;color:#fff;display:flex;justify-content:center;align-items:center;gap:14px;font-weight:800;font-size:34px;opacity:0"><div class="chk" style="width:42px;height:42px"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>C'est parti</div>
-        <div id="ripple" style="position:absolute;left:250px;bottom:92px;width:40px;height:40px;margin:-20px;border-radius:50%;border:6px solid #fff;opacity:0"></div>
+      <div class="screen" style="background:linear-gradient(#FFFFFF,#F6F8FD)">
+        <div style="margin:76px 18px 0;height:78px;border-radius:40px;background:#fff;box-shadow:0 10px 26px -10px rgba(10,10,10,.18);display:flex;align-items:center;justify-content:space-between;padding:0 28px"><img src="assets/logo-officiel.png" style="width:150px" alt=""><div style="width:34px"><div style="height:4px;border-radius:2px;background:#0A0A0A"></div><div style="height:4px;border-radius:2px;background:#0A0A0A;margin-top:9px"></div></div></div>
+        <div style="margin:34px auto 0;width:max-content;border:1.5px solid #C9D7FB;background:#EEF3FF;border-radius:999px;padding:9px 20px;font-weight:700;font-size:15px;letter-spacing:.12em;color:#1353F4;display:flex;align-items:center;gap:10px"><span style="width:9px;height:9px;border-radius:50%;background:#1353F4;display:block"></span>AGENCE DE COMMUNICATION SPORTIVE</div>
+        <div style="padding:26px 26px 0;text-align:center;font-weight:900;font-size:44px;line-height:1.04;letter-spacing:-.04em">On aide les clubs amateurs à avoir une image plus <span class="blue">professionnelle</span>.</div>
+        <div style="padding:20px 30px 0;text-align:center;font-weight:600;font-size:19px;line-height:1.55;color:#6B7280">Logos, maillots, réseaux sociaux et supports de communication : tout ce qu'il faut pour valoriser votre club tout au long de la saison.</div>
+        <div id="btn" style="margin:28px 26px 0;height:76px;border-radius:40px;background:#1353F4;color:#fff;display:grid;place-items:center;font-weight:800;font-size:25px;box-shadow:0 14px 30px -12px rgba(19,83,244,.6);position:relative">Parlez-nous de votre club →<div id="ripple" style="position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px;border-radius:50%;border:6px solid #fff;opacity:0"></div></div>
+        <div style="margin:14px 26px 0;height:76px;border-radius:40px;border:1.5px solid #E3E8F4;background:#fff;display:grid;place-items:center;font-weight:600;font-size:24px;color:#6B7280">Voir nos packs</div>
+        <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:28px 20px 0"><div style="border:1.5px solid #E3E8F4;border-radius:999px;padding:9px 18px;font-weight:600;font-size:19px;color:#6B7280;background:#fff">🤾 Handball</div><div style="border:1.5px solid #E3E8F4;border-radius:999px;padding:9px 18px;font-weight:600;font-size:19px;color:#6B7280;background:#fff">⚽ Football</div><div style="border:1.5px solid #E3E8F4;border-radius:999px;padding:9px 18px;font-weight:600;font-size:19px;color:#6B7280;background:#fff">🏀 Basket</div><div style="border:1.5px solid #E3E8F4;border-radius:999px;padding:9px 18px;font-weight:600;font-size:19px;color:#6B7280;background:#fff">🏉 Rugby</div><div style="border:1.5px solid #E3E8F4;border-radius:999px;padding:9px 18px;font-weight:600;font-size:19px;color:#6B7280;background:#fff">+ Tous les sports</div></div>
+        <div style="position:absolute;left:24px;right:24px;bottom:26px;height:66px;border-radius:34px;background:rgba(255,255,255,.95);box-shadow:0 8px 24px -8px rgba(10,10,10,.25);display:grid;place-items:center;font-weight:600;font-size:24px">klubik.pro</div>
       </div>
     </div>
     <svg id="cursor" viewBox="0 0 64 80" style="position:absolute;left:780px;top:1620px;width:92px;height:115px;opacity:0;filter:drop-shadow(0 10px 14px rgba(10,10,10,.35))"><path d="M10 6 L10 62 L24 50 L34 74 L44 70 L34 46 L54 46 Z" fill="#fff" stroke="#0A0A0A" stroke-width="4" stroke-linejoin="round"/></svg>
@@ -207,10 +208,10 @@ leave("#s5 .w", 16.0); tl.to("#cr1, #cr2, #nm1, #nm2", { opacity: 0, scale: .85,
 // S6 : on en parle, clic sur le site
 drop("#s6 .w", 16.25, .2);
 tl.fromTo("#phone2", { y: 1300, rotate: 5 }, { y: 0, rotate: 0, duration: .6, ease: E }, 16.3);
-tl.fromTo("#cursor", { x: 300, y: 300, opacity: 0 }, { x: -260, y: -90, opacity: 1, duration: .7, ease: "power3.inOut" }, 16.95);
+tl.fromTo("#cursor", { x: 300, y: 300, opacity: 0 }, { x: -330, y: -430, opacity: 1, duration: .7, ease: "power3.inOut" }, 16.95);
 tl.to("#cursor", { scale: .82, duration: .08, yoyo: true, repeat: 1 }, 17.7);
 tl.fromTo("#ripple", { scale: .5, opacity: .9 }, { scale: 4, opacity: 0, duration: .5, ease: "power2.out" }, 17.75);
-tl.to("#btn2", { opacity: 1, duration: .15 }, 17.8);
+tl.to("#btn", { scale: .95, duration: .1, yoyo: true, repeat: 1 }, 17.7);
 tl.to("#cursor", { x: -140, y: 200, opacity: 0, duration: .45, ease: "power2.in" }, 18.3);
 
 // S7 : logo
