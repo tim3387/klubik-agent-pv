@@ -26,10 +26,11 @@ Au moindre doute, demande en une question : « Tu veux que je monte ta vidéo fa
 
 | Charte | Valeur |
 |---|---|
-| Bleu principal | `#1353F4` (sur fond sombre : `#2F6BFF`) |
-| Bleu foncé | `#0C3ECC` |
-| Bleu nuit | `#081236` (fonds sombres : `#050B22` → `#071033`) |
-| Clair | `#F2F4F9`, blanc, gris texte `#4A5372` |
+| Bleu principal | `#1353F4` |
+| Bleu foncé | `#0C3ECC` : c'est le bleu le plus sombre de la charte. Fonds « sombres » = dégradé `#1353F4` → `#0C3ECC`, textes et accents en blanc |
+| Clair | bleu clair `#EEF3FF`, blanc `#FFFFFF`, gris texte `#6B7280` |
+| Noir | `#0A0A0A` |
+| Interdit | tout bleu hors charte (bleu nuit `#081236`, `#050B22`, `#2F6BFF`…) : demande de Timothé du 6 décembre 2026 |
 | Titres | Montserrat 800 à 900, capitales |
 | Liaison | Playfair Display italique |
 | Logo | `public/brand/kit/logos/` (bleu et blanc) |
