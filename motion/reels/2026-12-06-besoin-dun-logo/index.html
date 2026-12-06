@@ -14,7 +14,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
 #root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#F2F4F9;font-family:M,sans-serif}
 .scene{position:absolute;inset:0;overflow:hidden}
 .layer{position:absolute;inset:0}
-.msg{position:absolute;left:0;right:0;top:672px;text-align:center;font-weight:900;font-size:92px;line-height:.98;letter-spacing:-.03em;text-transform:uppercase}
+.msg{position:absolute;left:0;right:0;top:772px;transform:translateY(-50%);text-align:center;font-weight:900;font-size:92px;line-height:.98;letter-spacing:-.03em;text-transform:uppercase}
 #dark .msg{color:#081236}
 #blue .msg{color:#1353F4}
 #arm{position:absolute;left:540px;top:-760px;width:0;height:0;filter:drop-shadow(14px 18px 14px rgba(8,18,54,.22))}
@@ -28,16 +28,22 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#F2F4F9}
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="14.6" data-width="1080" data-height="1920" data-fps="30">
-  <div id="s1" class="scene clip" data-start="0" data-duration="12" data-track-index="0">
+<div id="root" data-composition-id="main" data-start="0" data-duration="13.9" data-width="1080" data-height="1920" data-fps="30">
+  <div id="s1" class="scene clip" data-start="0" data-duration="11.3" data-track-index="0">
     <img id="toplogo" src="assets/logo-officiel.png" alt="">
-    <div id="dark" class="layer"><div class="msg">Besoin d&rsquo;un<br>logo&nbsp;?</div></div>
+    <div id="dark" class="layer">
+      <div id="d1" class="msg">Besoin de<br>visuels&nbsp;?</div>
+      <div id="d2" class="msg" style="opacity:0">Besoin de<br>maillots&nbsp;?</div>
+      <div id="d3" class="msg" style="opacity:0">Besoin d&rsquo;un<br>logo&nbsp;?</div>
+      <div id="d4" class="msg" style="opacity:0">Besoin de<br>gagner du<br>temps&nbsp;?</div>
+      <div id="d5" class="msg" style="opacity:0;font-size:86px">Besoin<br>d&rsquo;all&eacute;ger vos<br>b&eacute;n&eacute;voles&nbsp;?</div>
+    </div>
     <div id="blue" class="layer"><div class="msg">On en<br>parle&nbsp;!</div></div>
     <div class="foot" id="f1">LOGOS &middot; MAILLOTS &middot; R&Eacute;SEAUX SOCIAUX</div>
     <div class="foot" id="f2">Pour les clubs amateurs</div>
     <div id="arm"><div id="string"></div><div id="badge"><img src="assets/k-mark.png" alt=""></div></div>
   </div>
-  <div id="s2" class="scene clip" data-start="12" data-duration="2.6" data-track-index="1" style="background:#000">
+  <div id="s2" class="scene clip" data-start="11.3" data-duration="2.6" data-track-index="1" style="background:#000">
     <img id="endlogo" src="assets/logo-officiel.png" style="position:absolute;left:240px;top:880px;width:600px;opacity:0" alt="">
   </div>
 </div>
@@ -57,9 +63,15 @@ function pose(t) {
 }
 var o = { t: 0 };
 pose(0);
-tl.to(o, { t: 12, duration: 12, ease: "none", onUpdate: function () { pose(o.t); } }, 0);
-tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 12.1);
-tl.to("#endlogo", { opacity: 0, duration: .5 }, 14.0);
+// 5 allers-retours : la question change quand le pendule est tout à droite (elle est alors cachée).
+// Il s'arrête tout à droite sur « On en parle ! » (10,8 s), puis le logo.
+tl.to(o, { t: 10.8, duration: 10.8, ease: "none", onUpdate: function () { pose(o.t); } }, 0);
+[1.2, 3.6, 6.0, 8.4].forEach(function (t, i) {
+  tl.set("#d" + (i + 1), { opacity: 0 }, t);
+  tl.set("#d" + (i + 2), { opacity: 1 }, t);
+});
+tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 11.4);
+tl.to("#endlogo", { opacity: 0, duration: .5 }, 13.3);
 window.__timelines["main"] = tl;
 </script>
 </body>
