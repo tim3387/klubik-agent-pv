@@ -2,11 +2,12 @@
 
 Les fichiers sont dans `sons/lib/<catégorie>/` (mp3). **Toujours chercher ici avant de générer ou de télécharger.** Pour en ajouter : générer avec ElevenLabs (ou choisir dans une autre source), ranger le fichier, ajouter une ligne ci-dessous. Comment générer et quels prompts : `docs/guides/banque-de-sons.md`.
 
-Catégories : `interface/` (whoosh, clics, pops, notifications, compteurs, glitch, flash), `impacts/` (impacts, montées, fins), `sport/` (ballon, sifflets, foule, gymnase), `papier/` (pages, impression, tampon), `ambiances/`.
+Catégories : `musiques/` (fonds musicaux libres de droits), `interface/` (whoosh, clics, pops, notifications, compteurs, glitch, flash), `impacts/` (impacts, montées, fins), `sport/` (ballon, sifflets, foule, gymnase), `papier/` (pages, impression, tampon), `ambiances/`.
 
 | Fichier | Catégorie | Moment du réel | Prompt ou source | Durée |
 |---|---|---|---|---|
-| *(vide pour l'instant : à remplir à la première génération)* | | | | |
+| `musiques/like-a-loop-machine.mp3` | musiques | Fond électro rythmé, 105 battements par minute (une mesure = 2,29 s). Utilisé : réel pendule « Besoin de… ? On en parle ! » | Mixkit (id 876), Michael Ramir C., licence Mixkit Stock Music Free : usage commercial, sans mention | 2 min 09 |
+| `musiques/motivating-mornings.mp3` | musiques | Fond sous une voix, positif. Utilisé : réel sponsor (−18 dB sous la voix) | Mixkit (id 33), licence Mixkit Stock Music Free : usage commercial, sans mention | 1 min 36 |
 
 ## En attendant : les sons libres de droits de Higgsfield
 | Moment | Fichier (bac à sable Higgsfield, `sfx_lib/`) |
