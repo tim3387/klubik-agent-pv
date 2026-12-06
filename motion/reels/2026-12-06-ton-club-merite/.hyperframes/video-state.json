@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "historyId": "c5b11bc7-b972-424b-9fe0-4d9daffd5ed7",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/c1/c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    "assets/logo-blanc.png": {
+      "hash": "ad4b49b425b3e2223a8b8a5b7361572d20da9606a13ca3a900d1106ad8b0c639",
+      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/ad/ad4b49b425b3e2223a8b8a5b7361572d20da9606a13ca3a900d1106ad8b0c639"
+    },
+    "assets/logo-officiel.png": {
+      "hash": "4a3aaf1664b0c92ae2d06367ead79e288bea41989f3f0cfd1fbdbe17268e77b3",
+      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/4a/4a3aaf1664b0c92ae2d06367ead79e288bea41989f3f0cfd1fbdbe17268e77b3"
+    },
+    "assets/montserrat-latin-700-normal.woff2": {
+      "hash": "f9d9e65b15372cebcafc3acd1e664a564c5c4b23278de4d5760de9a13c530371",
+      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/f9/f9d9e65b15372cebcafc3acd1e664a564c5c4b23278de4d5760de9a13c530371"
+    },
+    "assets/montserrat-latin-800-normal.woff2": {
+      "hash": "ba826fb84c2e961578adf3a08b5778b87905d4443445d1d56d84f9f157d5ea4b",
+      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/ba/ba826fb84c2e961578adf3a08b5778b87905d4443445d1d56d84f9f157d5ea4b"
+    },
+    "assets/montserrat-latin-900-normal.woff2": {
+      "hash": "5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205",
+      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/5b/5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205"
+    },
+    "assets/playfair-display-latin-700-italic.woff2": {
+      "hash": "de2f4041e7ef84f418bd0144484e521e8df849aff47762230c981704b9661877",
+      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/de/de2f4041e7ef84f418bd0144484e521e8df849aff47762230c981704b9661877"
+    },
+    "index.html": {
+      "hash": "63b7036aae454c8bbd96af45b39971b57f26b53c6e49575b483c59bd14d339b9",
+      "content": "/root/.cache/hyperframes/history/c5b11bc7-b972-424b-9fe0-4d9daffd5ed7/blobs/63/63b7036aae454c8bbd96af45b39971b57f26b53c6e49575b483c59bd14d339b9"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "9be002a3-6929-4831-b8c5-5ea8cf2b5c92",
+      "completedAt": 1796575313573,
+      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/club-muet.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
