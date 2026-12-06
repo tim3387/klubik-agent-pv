@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Klubik - Molette des r&eacute;alisations (B)</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:M;font-weight:800;src:url(assets/montserrat-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:M;font-weight:900;src:url(assets/montserrat-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:P;font-weight:700;font-style:italic;src:url(assets/playfair-display-latin-700-italic.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050B22}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#050B22;font-family:M,sans-serif;color:#fff}
+.field{position:absolute;inset:0;background:radial-gradient(900px 900px at 50% 52%,rgba(19,83,244,.30),transparent 70%),linear-gradient(#071033,#040920)}
+.scene{position:absolute;inset:0;overflow:hidden}
+#arc{position:absolute;inset:0}
+.cd{position:absolute;left:0;top:0;width:170px;height:212px;margin:-106px 0 0 -85px;border-radius:16px;overflow:hidden;background:#0A1440;box-shadow:0 20px 40px -10px rgba(0,0,0,.6)}
+.cd img{display:block;width:100%;height:100%;object-fit:cover}
+.cd.on{outline:5px solid #2F6BFF;box-shadow:0 0 50px rgba(47,107,255,.8),0 20px 40px -10px rgba(0,0,0,.6)}
+.tx{position:absolute;left:0;right:0;top:400px;text-align:center;font-weight:800;font-size:72px;letter-spacing:-.01em}
+.tx em{font-family:P,serif;font-style:italic;font-weight:700;font-size:108px;color:#2F6BFF}
+.lab{position:absolute;left:0;right:0;top:1060px;text-align:center;font-weight:800;font-size:34px;letter-spacing:.16em;text-transform:uppercase;color:#fff}
+.dot{display:inline-block;width:16px;height:16px;border-radius:50%;background:#2F6BFF;margin-right:16px;vertical-align:4px}
+#mouse{position:absolute;left:400px;top:1420px;width:280px;height:420px}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="10.8" data-width="1080" data-height="1920" data-fps="30">
+  <div id="s1" class="scene clip" data-start="0" data-duration="8.2" data-track-index="0">
+    <div class="field"></div>
+    <div id="arc">
+      <div class="cd" id="c0"><img src="assets/stgilles-8.webp" alt=""></div>
+      <div class="cd" id="c1"><img src="assets/canva-1.webp" alt=""></div>
+      <div class="cd" id="c2"><img src="assets/stetienne-victoire.webp" alt=""></div>
+      <div class="cd" id="c3"><img src="assets/jaisle-groupe.webp" alt=""></div>
+      <div class="cd" id="c4"><img src="assets/stgilles-3.webp" alt=""></div>
+      <div class="cd" id="c5"><img src="assets/canva-2.webp" alt=""></div>
+      <div class="cd" id="c6"><img src="assets/jaisle-maillot.webp" alt=""></div>
+      <div class="cd" id="c7"><img src="assets/stetienne-match.webp" alt=""></div>
+      <div class="cd" id="c8"><img src="assets/stgilles-6.webp" alt=""></div>
+      <div class="cd" id="c9"><img src="assets/canva-3.webp" alt=""></div>
+      <div class="cd" id="c10"><img src="assets/jaisle-anniversaire.webp" alt=""></div>
+      <div class="cd" id="c11"><img src="assets/stgilles-1.webp" alt=""></div>
+      <div class="cd" id="c12"><img src="assets/stetienne-bienvenue.webp" alt=""></div>
+      <div class="cd" id="c13"><img src="assets/jaisle-ecusson.webp" alt=""></div>
+      <div class="cd" id="c14"><img src="assets/canva-4.webp" alt=""></div>
+      <div class="cd" id="c15"><img src="assets/stgilles-2.webp" alt=""></div>
+      <div class="cd" id="c16"><img src="assets/jaisle-match.webp" alt=""></div>
+      <div class="cd" id="c17"><img src="assets/stetienne-mitemps.webp" alt=""></div>
+      <div class="cd" id="c18"><img src="assets/stgilles-4.webp" alt=""></div>
+      <div class="cd" id="c19"><img src="assets/stgilles-9.webp" alt=""></div>
+      <div class="cd" id="c20"><img src="assets/jaisle-coupedefrance.webp" alt=""></div>
+      <div class="cd" id="c21"><img src="assets/canva-5.webp" alt=""></div>
+      <div class="cd" id="c22"><img src="assets/stetienne-partenaire.webp" alt=""></div>
+      <div class="cd" id="c23"><img src="assets/stgilles-10.webp" alt=""></div>
+      <div class="cd" id="c24"><img src="assets/jaisle-programme.webp" alt=""></div>
+      <div class="cd" id="c25"><img src="assets/stetienne-planning.webp" alt=""></div>
+      <div class="cd" id="c26"><img src="assets/stgilles-5.webp" alt=""></div>
+      <div class="cd" id="c27"><img src="assets/jaisle-calendrier.webp" alt=""></div>
+      <div class="cd" id="c28"><img src="assets/stgilles-7.webp" alt=""></div>
+      <div class="cd" id="c29"><img src="assets/jaisle-maillot-exterieur.webp" alt=""></div>
+    </div>
+    <div class="lab" id="l0" style="opacity:0"><span class="dot"></span>Affiche de match</div>
+    <div class="lab" id="l6" style="opacity:0"><span class="dot"></span>Maillot</div>
+    <div class="lab" id="l13" style="opacity:0"><span class="dot"></span>&Eacute;cusson</div>
+    <div class="lab" id="l19" style="opacity:0"><span class="dot"></span>Calendrier</div>
+    <div class="lab" id="l26" style="opacity:0"><span class="dot"></span>R&eacute;sultats</div>
+    <div class="tx" id="t0" style="opacity:0">Et si tes visuels<em></em></div>
+    <div class="tx" id="t1" style="opacity:0">&eacute;taient pr&ecirc;ts<em></em></div>
+    <div class="tx" id="t2" style="opacity:0">avant<em></em></div>
+    <div class="tx" id="t3" style="opacity:0">le <em>match&nbsp;?</em></div>
+    <svg id="mouse" viewBox="0 0 280 420">
+      <defs>
+        <linearGradient id="body" x1="0" x2="1"><stop offset="0" stop-color="#DDE3F2"/><stop offset=".5" stop-color="#FFFFFF"/><stop offset="1" stop-color="#C3CCE4"/></linearGradient>
+        <clipPath id="wheelclip"><rect x="122" y="70" width="36" height="84" rx="18"/></clipPath>
+        <radialGradient id="shadow"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+      </defs>
+      <ellipse cx="140" cy="400" rx="130" ry="18" fill="url(#shadow)"/>
+      <path d="M140 8 C60 8 14 70 14 170 L14 270 C14 350 70 400 140 400 C210 400 266 350 266 270 L266 170 C266 70 220 8 140 8 Z" fill="url(#body)"/>
+      <path d="M140 8 L140 170" stroke="#9AA6C6" stroke-width="3"/>
+      <path d="M14 175 C80 190 200 190 266 175" stroke="#B4BED8" stroke-width="3" fill="none"/>
+      <rect x="118" y="64" width="44" height="96" rx="22" fill="#081236"/>
+      <g clip-path="url(#wheelclip)"><rect x="122" y="70" width="36" height="84" fill="#1353F4"/>
+        <g id="ridges"><rect x="122" y="40" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="54" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="68" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="82" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="96" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="110" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="124" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="138" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="152" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="166" width="36" height="5" fill="#0C3ECC"/><rect x="122" y="180" width="36" height="5" fill="#0C3ECC"/></g>
+      </g>
+    </svg>
+  </div>
+  <div id="s2" class="scene clip" data-start="8.2" data-duration="2.6" data-track-index="1" style="background:#000">
+    <img id="endlogo" src="assets/logo-officiel.png" style="position:absolute;left:240px;top:880px;width:600px;opacity:0" alt="">
+  </div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var tl = gsap.timeline({ paused: true });
+var N = 30, SP = [[1.0, 0.75, 6], [2.55, 0.75, 13], [4.1, 0.75, 19], [5.65, 0.8, 26]], CX = 540, CY = 1360, R = 600, STEP = 18;
+function ease(p) { return p < .5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2; }
+function rotAt(t) { var r = 0; for (var k = 0; k < SP.length; k++) { var s = SP[k], from = k ? SP[k-1][2] : 0;
+  if (t <= s[0]) return r; if (t >= s[0] + s[1]) { r = s[2]; continue; } return from + (s[2] - from) * ease((t - s[0]) / s[1]); } return r; }
+var cds = [], arc = document.getElementById("arc"), ridges = document.getElementById("ridges");
+for (var i = 0; i < N; i++) cds.push(document.getElementById("c" + i));
+function render(t) {
+  var rot = rotAt(t), v = Math.abs(rotAt(t + 1/60) - rotAt(t - 1/60)) * 30;   // cartes par seconde
+  for (var i = 0; i < N; i++) {
+    var rel = i - rot; rel = ((rel % N) + N + N/2) % N - N/2;
+    var a = rel * STEP * Math.PI / 180, x = CX + R * Math.sin(a), y = CY - R * Math.cos(a);
+    var near = Math.max(0, 1 - Math.abs(rel)), sc = 1 + .5 * near;
+    var op = Math.abs(rel) > 5.6 ? 0 : Math.min(1, 6.1 - Math.abs(rel));
+    var c = cds[i]; c.style.transform = "translate(" + x + "px," + y + "px) rotate(" + (rel * STEP) + "deg) scale(" + sc + ")";
+    c.style.opacity = op; c.style.zIndex = 100 - Math.round(Math.abs(rel) * 2);
+    c.className = (Math.abs(rel) < .5 && v < 2) ? "cd on" : "cd";
+  }
+  // flou de vitesse : seulement pendant le coup de molette, comme l'exemple
+  arc.style.filter = v > 3 ? "blur(" + Math.min(7, (v - 3) * .35).toFixed(2) + "px)" : "none";
+  ridges.setAttribute("transform", "translate(0," + ((rot * 14 * 3) % 14) + ")");
+}
+var o = { t: 0 }; render(0);
+tl.to(o, { t: 8.2, duration: 8.2, ease: "none", onUpdate: function () { render(o.t); } }, 0);
+// étiquettes : visibles à l'arrêt
+var stops = [[0, 0.0, 0.9]].concat(SP.map(function (s, k) { return [s[2], s[0] + s[1] + .05, (k + 1 < SP.length ? SP[k+1][0] - .1 : 8.2)]; }));
+stops.forEach(function (s) { var id = "#l" + s[0]; tl.fromTo(id, { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: .25, immediateRender: false }, s[1]); tl.to(id, { opacity: 0, duration: .12 }, s[2]); });
+// texte mot à mot
+var TS = [0.15, 2.0, 3.85, 5.7];
+TS.forEach(function (t, j) { tl.fromTo("#t" + j, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .25, ease: "power2.out", immediateRender: false }, t);
+  if (j + 1 < TS.length) tl.to("#t" + j, { opacity: 0, duration: .1 }, TS[j+1] - .05); });
+tl.to("#mouse", { y: 6, duration: .08, yoyo: true, repeat: 1 }, SP[0][0]);
+tl.fromTo("#endlogo", { opacity: 0, scale: .92 }, { opacity: 1, scale: 1, duration: .6, ease: "power2.out" }, 8.299999999999999);
+tl.to("#endlogo", { opacity: 0, duration: .5 }, 10.20);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
