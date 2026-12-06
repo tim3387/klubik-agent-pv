@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Klubik - On crée ton identité visuelle</title>
+<!-- Généré par outils/gen_identite.py : les temps sont en temps musicaux (1 temps = 0.6667 s) -->
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:M;font-weight:600;src:url(assets/montserrat-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:M;font-weight:700;src:url(assets/montserrat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:M;font-weight:800;src:url(assets/montserrat-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:M;font-weight:900;src:url(assets/montserrat-latin-900-normal.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0A0A0A}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0A0A0A;font-family:M,sans-serif;color:#fff}
+.full{position:absolute;inset:0}
+.glow{background:radial-gradient(760px 900px at 50% 50%,rgba(19,83,244,.55),rgba(12,62,204,.18) 45%,rgba(10,10,10,0) 75%),#0A0A0A}
+.grid{background-image:linear-gradient(rgba(19,83,244,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(19,83,244,.10) 1px,transparent 1px);background-size:60px 60px;-webkit-mask-image:radial-gradient(closest-side,#000,transparent);mask-image:radial-gradient(closest-side,#000,transparent)}
+#cam{position:absolute;inset:0}
+#stage{position:absolute;left:310px;top:490px;width:460px;height:940px;perspective:1800px}
+#ph{position:absolute;inset:0;transform-style:preserve-3d}
+.lay{position:absolute;inset:0;border-radius:66px}
+.front{background:#0A0A0A;border:2px solid rgba(255,255,255,.28);padding:12px;box-shadow:0 0 80px rgba(19,83,244,.35)}
+.scr{position:relative;width:100%;height:100%;border-radius:54px;overflow:hidden;background:#0A0A0A}
+.isl{position:absolute;left:50%;top:16px;width:120px;height:34px;margin-left:-60px;border-radius:18px;background:#000;z-index:3}
+.av{width:132px;height:132px;border-radius:50%;padding:5px;background:conic-gradient(#1353F4,#EEF3FF,#0C3ECC,#1353F4)}
+.av>div{width:100%;height:100%;border-radius:50%;border:4px solid #0A0A0A;background:#1353F4;display:grid;place-items:center}
+.hl{display:flex;flex-direction:column;align-items:center;gap:8px;font-weight:600;font-size:15px}
+.hl i{display:block;width:74px;height:74px;border-radius:50%;border:2px solid rgba(255,255,255,.35);background-size:cover;background-position:center}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;margin-top:10px}
+.g div{aspect-ratio:4/5;background-size:cover;background-position:center}
+.btn{flex:1;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:700;font-size:17px}
+#cubeS{position:absolute;left:50%;top:50%;width:0;height:0;perspective:1400px}
+#cube{position:absolute;left:-170px;top:-170px;width:340px;height:340px;transform-style:preserve-3d}
+.f{position:absolute;inset:0;background:linear-gradient(135deg,#1353F4,#0C3ECC);border:3px solid rgba(255,255,255,.35);display:grid;place-items:center;box-shadow:inset 0 0 60px rgba(255,255,255,.12)}
+.f img{width:250px}
+.light{background:radial-gradient(900px 1300px at 50% 46%,#FFFFFF 0%,#EEF3FF 38%,#6B7280 100%)}
+.tw{position:absolute;left:0;right:0;text-align:center;font-weight:900;text-transform:uppercase;letter-spacing:-.04em;line-height:1}
+.w{display:inline-block;margin:0 .1em;opacity:0}
+.box{background:#0A0A0A;color:#fff;padding:0 .14em .04em}
+.gw{text-shadow:0 0 28px rgba(255,255,255,.55)}
+.bw{color:#1353F4;text-shadow:0 0 24px rgba(19,83,244,.95),0 0 70px rgba(19,83,244,.6)}
+.st{position:absolute;top:620px;width:10px;height:680px;border-radius:6px;background:linear-gradient(transparent,#fff 30%,#fff 70%,transparent);transform-origin:50% 0;opacity:0;box-shadow:0 0 18px rgba(255,255,255,.8)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="16.334" data-width="1080" data-height="1920" data-fps="30">
+  <div id="bg1" class="full glow clip" data-start="0" data-duration="6.734" data-track-index="0"><div class="full grid"></div></div>
+
+  <!-- 1-2 : téléphone 3D, profil, plongée -->
+  <div id="ps" class="full clip" data-start="0" data-duration="4.834" data-track-index="1">
+    <div id="cam">
+      <div id="stage"><div id="ph">
+        <div class="lay" style="background:#1a1d24;transform:translateZ(-18px)"></div>
+        <div class="lay" style="background:#2b2f38;transform:translateZ(-14px)"></div>
+        <div class="lay" style="background:#3a3f4a;transform:translateZ(-10px)"></div>
+        <div class="lay" style="background:#2b2f38;transform:translateZ(-6px)"></div>
+        <div class="lay" style="background:#1a1d24;transform:translateZ(-2px)"></div>
+        <div class="lay front"><div class="scr">
+          <div class="isl"></div>
+          <div style="padding:64px 22px 0;display:flex;justify-content:space-between;align-items:center"><div style="font-weight:800;font-size:27px">klubik.pro ⌄</div><div style="display:flex;gap:18px;font-size:26px;font-weight:700">＋ ≡</div></div>
+          <div style="padding:20px 22px 0;display:flex;align-items:center;gap:22px">
+            <div class="av"><div><img src="assets/logo-blanc.png" style="width:96px" alt=""></div></div>
+            <div><div style="font-weight:800;font-size:25px">Klubik</div><div style="font-weight:600;font-size:17px;color:#EEF3FF;opacity:.7;margin-top:4px">Marketing sportif</div></div>
+          </div>
+          <div style="padding:16px 22px 0;font-weight:600;font-size:17px;line-height:1.45">Agence de marketing sportif pour clubs amateurs 🏆<br>Logos · Maillots · Réseaux sociaux<br><span style="color:#EEF3FF;font-weight:700">klubik.pro</span></div>
+          <div style="padding:16px 22px 0;display:flex;gap:10px"><div class="btn" style="background:#1353F4">Suivre</div><div class="btn" style="background:rgba(255,255,255,.12)">Message</div></div>
+          <div style="padding:18px 22px 0;display:flex;gap:20px">
+            <div class="hl"><i style="background-image:url(assets/jaisle-maillot.webp)"></i>Maillots</div>
+            <div class="hl"><i style="background-image:url(assets/stgilles-3.webp)"></i>Affiches</div>
+            <div class="hl"><i style="background-image:url(assets/canva-1.webp)"></i>Templates</div>
+            <div class="hl"><i style="background-image:url(assets/jaisle-calendrier.webp)"></i>Calendrier</div>
+          </div>
+          <div class="g">
+            <div style="background-image:url(assets/jaisle-match.webp)"></div><div style="background-image:url(assets/stgilles-6.webp)"></div><div style="background-image:url(assets/canva-2.webp)"></div>
+            <div style="background-image:url(assets/stgilles-2.webp)"></div><div style="background-image:url(assets/jaisle-coupedefrance.webp)"></div><div style="background-image:url(assets/stgilles-9.webp)"></div>
+            <div style="background-image:url(assets/jaisle-groupe.webp)"></div><div style="background-image:url(assets/canva-4.webp)"></div><div style="background-image:url(assets/stgilles-5.webp)"></div>
+            <div style="background-image:url(assets/jaisle-programme.webp)"></div><div style="background-image:url(assets/stgilles-10.webp)"></div><div style="background-image:url(assets/jaisle-maillot.webp)"></div>
+          </div>
+        </div></div>
+      </div></div>
+    </div>
+  </div>
+
+  <!-- 3 : cube -->
+  <div id="cs" class="full clip" data-start="4.667" data-duration="2.067" data-track-index="2">
+    <div id="cubeS"><div id="cube">
+      <div class="f" style="transform:translateZ(170px)"><img src="assets/logo-blanc.png" alt=""></div>
+      <div class="f" style="transform:rotateY(180deg) translateZ(170px)"><img src="assets/logo-blanc.png" alt=""></div>
+      <div class="f" style="transform:rotateY(90deg) translateZ(170px)"><img src="assets/logo-blanc.png" alt=""></div>
+      <div class="f" style="transform:rotateY(-90deg) translateZ(170px)"><img src="assets/logo-blanc.png" alt=""></div>
+      <div class="f" style="transform:rotateX(90deg) translateZ(170px)"></div>
+      <div class="f" style="transform:rotateX(-90deg) translateZ(170px)"></div>
+    </div></div>
+  </div>
+
+  <!-- 4 : on ne fait pas juste des visuels -->
+  <div id="t1" class="full light clip" data-start="6.667" data-duration="3.367" data-track-index="3" style="color:#0A0A0A">
+    <div id="t1g" class="full">
+      <div class="tw" style="top:690px;font-size:104px"><span class="w">On</span><span class="w">ne</span><span class="w">fait</span><span class="w">pas</span></div>
+      <div class="tw" style="top:820px;font-size:128px"><span class="w box">juste</span><span class="w">des</span></div>
+      <div class="tw" style="top:975px;font-size:158px"><span class="w">visuels.</span></div>
+    </div>
+  </div>
+
+  <!-- 5 : on crée ton identité visuelle -->
+  <div id="t2" class="full clip" data-start="10.000" data-duration="3.467" data-track-index="4" style="background:#0A0A0A">
+    <div id="t2g" class="full">
+      <div class="tw gw" style="top:640px;font-size:118px"><span class="w">On</span><span class="w">crée</span></div>
+      <div class="tw bw" style="top:790px;font-size:124px"><span class="w">ton identité</span></div>
+      <div class="tw gw" style="top:945px;font-size:150px"><span class="w">visuelle.</span></div>
+    </div>
+  </div>
+
+  <div id="streaks" class="full clip" data-start="12.934" data-duration="0.600" data-track-index="6">
+    <div class="st" style="left:330px"></div><div class="st" style="left:430px;top:600px"></div><div class="st" style="left:530px;top:590px"></div><div class="st" style="left:630px;top:600px"></div><div class="st" style="left:730px"></div>
+  </div>
+
+  <div id="flash" class="full clip" data-start="4.467" data-duration="0.733" data-track-index="5" style="background:#1353F4;opacity:0"></div>
+
+  <!-- 6 : logo -->
+  <div id="end" class="full clip" data-start="13.334" data-duration="3.000" data-track-index="7" style="background:#0A0A0A">
+    <div class="full" style="background:radial-gradient(600px 400px at 50% 50%,rgba(19,83,244,.35),transparent 70%)"></div>
+    <img id="logo" src="assets/logo-blanc.png" style="position:absolute;left:220px;top:867px;width:640px;opacity:0;filter:drop-shadow(0 0 26px rgba(19,83,244,.95)) drop-shadow(0 0 8px rgba(255,255,255,.6))" alt="">
+  </div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var U = 0.6667;
+function b(x) { return x * U; }
+var tl = gsap.timeline({ paused: true });
+
+// 1 : le téléphone flotte et tourne
+tl.fromTo("#ph", { rotateY: -80, rotateX: 18, rotateZ: -8, z: -900, y: 160 }, { rotateY: 22, rotateX: 8, rotateZ: 3, z: 0, y: 0, duration: b(4), ease: "power2.out" }, 0);
+// 2 : il se met à plat, puis on plonge dans la photo de profil
+tl.to("#ph", { rotateY: 0, rotateX: 0, rotateZ: 0, duration: b(1.2), ease: "power2.inOut", immediateRender: false }, b(4));
+tl.fromTo("#cam", { x: 0, y: 0, scale: 1, transformOrigin: "412px 687px" }, { x: 128, y: 273, scale: 16, duration: b(1.8), ease: "power3.in" }, b(5.1));
+tl.fromTo("#flash", { opacity: 0 }, { opacity: 1, duration: b(.3), ease: "power2.in" }, b(6.7));
+tl.to("#flash", { opacity: 0, duration: b(.6), ease: "power2.out" }, b(7.05));
+
+// 3 : le cube lumineux
+tl.fromTo("#cube", { scale: 2.6, rotateX: 0, rotateY: 0 }, { scale: 1, rotateX: -22, rotateY: 225, duration: b(1.6), ease: "power3.out" }, b(7));
+tl.to("#cube", { rotateX: 18, rotateY: 405, duration: b(1.4), ease: "sine.inOut", immediateRender: false }, b(8.6));
+tl.to("#cube", { scale: 0, rotateY: 520, duration: b(.35), ease: "power3.in", immediateRender: false }, b(9.7));
+
+// 4 : typographie claire, mots qui arrivent en 3D
+gsap.set("#t1g", { transformPerspective: 1600, rotateX: 16, rotateZ: -7 });
+tl.fromTo("#t1g", { scale: 1.12, rotateY: -14 }, { scale: .96, rotateY: 10, duration: b(5), ease: "none" }, b(10));
+var w1 = document.querySelectorAll("#t1 .w"), at1 = [10, 10.5, 11, 11.5, 12, 12.5, 12.75];
+for (var i = 0; i < w1.length; i++) tl.fromTo(w1[i], { opacity: 0, z: -700, rotateX: -80, transformPerspective: 1200 }, { opacity: 1, z: 0, rotateX: 0, duration: b(.45), ease: "back.out(1.6)" }, b(at1[i]));
+tl.fromTo("#t1g", { x: 0 }, { x: -14, duration: b(.08), yoyo: true, repeat: 3, immediateRender: false }, b(12.75));
+
+// 5 : typographie sombre et lumineuse
+gsap.set("#t2g", { transformPerspective: 1600, rotateX: -10, rotateZ: 4 });
+tl.fromTo("#t2g", { scale: .9, rotateY: 12 }, { scale: 1.05, rotateY: -8, duration: b(5), ease: "none" }, b(15));
+var w2 = document.querySelectorAll("#t2 .w"), at2 = [15, 15.5, 16, 17];
+for (var j = 0; j < w2.length; j++) tl.fromTo(w2[j], { opacity: 0, z: 600, rotateY: 70, transformPerspective: 1200 }, { opacity: 1, z: 0, rotateY: 0, duration: b(.5), ease: "power3.out" }, b(at2[j]));
+// griffures et sortie
+var st = document.querySelectorAll(".st");
+for (var k = 0; k < st.length; k++) {
+  tl.fromTo(st[k], { scaleY: 0, opacity: 1 }, { scaleY: 1, duration: b(.25), ease: "power3.out" }, b(19.45 + k * .05));
+  tl.to(st[k], { opacity: 0, duration: b(.3), immediateRender: false }, b(19.85));
+}
+tl.to("#t2g", { scaleX: 1.6, scaleY: .2, opacity: 0, duration: b(.4), ease: "power3.in", immediateRender: false }, b(19.6));
+
+// 6 : logo lumineux
+tl.fromTo("#logo", { opacity: 0, scale: .85 }, { opacity: 1, scale: 1, duration: b(1), ease: "power2.out" }, b(20.1));
+tl.to("#logo", { scale: 1.04, duration: b(3), ease: "none", immediateRender: false }, b(21.1));
+tl.set({}, {}, b(24.5));
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
