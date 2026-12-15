@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=1080, height=1920">
 <title>Klubik - On crée ton identité visuelle</title>
-<!-- Généré par outils/gen_identite.py : les temps sont en temps musicaux (1 temps = 0.6667 s) -->
+<!-- Généré par outils/gen_identite.py : les temps sont en temps musicaux (1 temps = 0.6316 s) -->
 <script src="assets/gsap.min.js"></script>
 <style>
 @font-face{font-family:M;font-weight:600;src:url(assets/montserrat-latin-600-normal.woff2) format("woff2")}
@@ -45,11 +45,11 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0A0A0A}
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="16.334" data-width="1080" data-height="1920" data-fps="30">
-  <div id="bg1" class="full glow clip" data-start="0" data-duration="6.734" data-track-index="0"><div class="full grid"></div></div>
+<div id="root" data-composition-id="main" data-start="0" data-duration="15.474" data-width="1080" data-height="1920" data-fps="30">
+  <div id="bg1" class="full glow clip" data-start="0" data-duration="6.379" data-track-index="0"><div class="full grid"></div></div>
 
   <!-- 1-2 : téléphone 3D, profil, plongée -->
-  <div id="ps" class="full clip" data-start="0" data-duration="4.834" data-track-index="1">
+  <div id="ps" class="full clip" data-start="0" data-duration="4.579" data-track-index="1">
     <div id="cam">
       <div id="stage"><div id="ph">
         <div class="lay" style="background:#1a1d24;transform:translateZ(-18px)"></div>
@@ -84,7 +84,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0A0A0A}
   </div>
 
   <!-- 3 : cube -->
-  <div id="cs" class="full clip" data-start="4.667" data-duration="2.067" data-track-index="2">
+  <div id="cs" class="full clip" data-start="4.421" data-duration="1.958" data-track-index="2">
     <div id="cubeS"><div id="cube">
       <div class="f" style="transform:translateZ(170px)"><img src="assets/logo-blanc.png" alt=""></div>
       <div class="f" style="transform:rotateY(180deg) translateZ(170px)"><img src="assets/logo-blanc.png" alt=""></div>
@@ -96,7 +96,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0A0A0A}
   </div>
 
   <!-- 4 : on ne fait pas juste des visuels -->
-  <div id="t1" class="full light clip" data-start="6.667" data-duration="3.367" data-track-index="3" style="color:#0A0A0A">
+  <div id="t1" class="full light clip" data-start="6.316" data-duration="3.190" data-track-index="3" style="color:#0A0A0A">
     <div id="t1g" class="full">
       <div class="tw" style="top:690px;font-size:104px"><span class="w">On</span><span class="w">ne</span><span class="w">fait</span><span class="w">pas</span></div>
       <div class="tw" style="top:820px;font-size:128px"><span class="w box">juste</span><span class="w">des</span></div>
@@ -105,7 +105,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0A0A0A}
   </div>
 
   <!-- 5 : on crée ton identité visuelle -->
-  <div id="t2" class="full clip" data-start="10.000" data-duration="3.467" data-track-index="4" style="background:#0A0A0A">
+  <div id="t2" class="full clip" data-start="9.474" data-duration="3.284" data-track-index="4" style="background:#0A0A0A">
     <div id="t2g" class="full">
       <div class="tw gw" style="top:640px;font-size:118px"><span class="w">On</span><span class="w">crée</span></div>
       <div class="tw bw" style="top:790px;font-size:124px"><span class="w">ton identité</span></div>
@@ -113,21 +113,21 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#0A0A0A}
     </div>
   </div>
 
-  <div id="streaks" class="full clip" data-start="12.934" data-duration="0.600" data-track-index="6">
+  <div id="streaks" class="full clip" data-start="12.253" data-duration="0.568" data-track-index="6">
     <div class="st" style="left:330px"></div><div class="st" style="left:430px;top:600px"></div><div class="st" style="left:530px;top:590px"></div><div class="st" style="left:630px;top:600px"></div><div class="st" style="left:730px"></div>
   </div>
 
-  <div id="flash" class="full clip" data-start="4.467" data-duration="0.733" data-track-index="5" style="background:#1353F4;opacity:0"></div>
+  <div id="flash" class="full clip" data-start="4.232" data-duration="0.695" data-track-index="5" style="background:#1353F4;opacity:0"></div>
 
   <!-- 6 : logo -->
-  <div id="end" class="full clip" data-start="13.334" data-duration="3.000" data-track-index="7" style="background:#0A0A0A">
+  <div id="end" class="full clip" data-start="12.632" data-duration="2.842" data-track-index="7" style="background:#0A0A0A">
     <div class="full" style="background:radial-gradient(600px 400px at 50% 50%,rgba(19,83,244,.35),transparent 70%)"></div>
     <img id="logo" src="assets/logo-blanc.png" style="position:absolute;left:220px;top:867px;width:640px;opacity:0;filter:drop-shadow(0 0 26px rgba(19,83,244,.95)) drop-shadow(0 0 8px rgba(255,255,255,.6))" alt="">
   </div>
 </div>
 <script>
 window.__timelines = window.__timelines || {};
-var U = 0.6667;
+var U = 0.6316;
 function b(x) { return x * U; }
 var tl = gsap.timeline({ paused: true });
 

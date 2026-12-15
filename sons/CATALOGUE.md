@@ -8,6 +8,7 @@ Catégories : `musiques/` (fonds musicaux libres de droits), `interface/` (whoos
 |---|---|---|---|---|
 | `musiques/like-a-loop-machine.mp3` | musiques | Fond électro rythmé, 105 battements par minute (une mesure = 2,29 s). Utilisé : réel pendule « Besoin de… ? On en parle ! » | Mixkit (id 876), Michael Ramir C., licence Mixkit Stock Music Free : usage commercial, sans mention | 2 min 09 |
 | `musiques/motivating-mornings.mp3` | musiques | Fond sous une voix, positif. Utilisé : réel sponsor (−18 dB sous la voix), réel « Tes réseaux sont à l'arrêt ? » (seule, sans voix) | Mixkit (id 33), licence Mixkit Stock Music Free : usage commercial, sans mention | 1 min 36 |
+| `musiques/thunder.mp3` | musiques | Fond hip-hop lourd et sombre, 95 battements par minute (un temps = 0,632 s, premier temps fort à 20,848 s). Utilisé : réel « On crée ton identité visuelle » | Mixkit (id 318), Arulo, licence Mixkit Stock Music Free : usage commercial, sans mention | 1 min 41 |
 
 ## En attendant : les sons libres de droits de Higgsfield
 | Moment | Fichier (bac à sable Higgsfield, `sfx_lib/`) |
