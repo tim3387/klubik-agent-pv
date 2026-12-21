@@ -24,25 +24,25 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF3FF}
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="16.667" data-width="1080" data-height="1920" data-fps="30">
-  <div id="bg" class="bg clip" data-start="0" data-duration="16.667" data-track-index="0"><div class="dots"></div></div>
-  <div id="wheel" class="clip" data-start="0" data-duration="16.667" data-track-index="1" style="position:absolute;inset:0">
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.667" data-width="1080" data-height="1920" data-fps="30">
+  <div id="bg" class="bg clip" data-start="0" data-duration="14.667" data-track-index="0"><div class="dots"></div></div>
+  <div id="wheel" class="clip" data-start="0" data-duration="14.667" data-track-index="1" style="position:absolute;inset:0">
     <div id="ticks"></div>
     <div id="labs"></div>
     <div id="cards"></div>
     <svg style="position:absolute;left:34px;top:1093px" width="56" height="54" viewBox="0 0 56 54"><path d="M4 4 L52 27 L4 50 L16 27 Z" fill="#1353F4"/></svg>
   </div>
-  <div id="top" class="clip" data-start="0" data-duration="16.667" data-track-index="2" style="position:absolute;left:0;right:0;top:0;height:520px;z-index:100;background:linear-gradient(#EEF3FF 70%,rgba(238,243,255,0))">
-    <img src="assets/logo-officiel.png" style="position:absolute;left:70px;top:130px;width:210px" alt="">
-    <div style="position:absolute;left:70px;top:230px;font-weight:900;font-size:86px;line-height:.98;letter-spacing:-.04em;text-transform:uppercase">Ce qu'on crée<br><span style="color:#1353F4">pour ton club</span></div>
+  <div id="top" class="clip" data-start="0" data-duration="14.667" data-track-index="2" style="position:absolute;left:0;right:0;top:0;height:400px;z-index:100;background:linear-gradient(#EEF3FF 72%,rgba(238,243,255,0))">
+    <img src="assets/logo-officiel.png" style="position:absolute;left:70px;top:118px;width:150px" alt="">
+    <div style="position:absolute;left:70px;top:190px;font-weight:900;font-size:62px;line-height:.98;letter-spacing:-.04em;text-transform:uppercase">Ce qu'on crée<br><span style="color:#1353F4">pour ton club</span></div>
   </div>
 </div>
 <script>
 window.__timelines = window.__timelines || {};
 var ITEMS = [
-  ["ja-5", "Jour de match"], ["ja-2", "Anniversaire|joueuse"], ["ja-3", "Calendrier|du mois"], ["ja-7", "Match|féminin"],
-  ["ja-1", "Équipe de|la semaine"], ["ja-4", "Programme|du week-end"], ["ja-10", "Groupe|du week-end"], ["ja-6", "Joueur|à l'affiche"],
-  ["ja-9", "Anniversaire|joueur"], ["ja-8", "Match|masculin"]
+  ["ja-5", "Jour de match"], ["ja-2", "Anniversaire|joueuse"], ["ja-3", "Calendrier|du mois"], ["ja-7", "Match séniors|féminines"],
+  ["ja-1", "Équipe de|la semaine"], ["ja-4", "Programme|du week-end"], ["ja-10", "Groupe|du week-end"],
+  ["ja-9", "Anniversaire|joueur"], ["ja-8", "Match séniors|masculins"]
 ];
 var N = ITEMS.length, CX = -700, CY = 1120, R1 = 790, RL = 830, R2 = 1460, DA = 14 * Math.PI / 180;
 var ticks = document.getElementById("ticks"), labs = document.getElementById("labs"), cards = document.getElementById("cards");
@@ -94,8 +94,8 @@ function pOf(t) {
 }
 var o = { t: 0 };
 render(0);
-tl.to(o, { t: 16.667, duration: 16.667, ease: "none", onUpdate: function () { render(pOf(o.t)); } }, 0);
-tl.set({}, {}, 16.667);
+tl.to(o, { t: 14.667, duration: 14.667, ease: "none", onUpdate: function () { render(pOf(o.t)); } }, 0);
+tl.set({}, {}, 14.667);
 window.__timelines["main"] = tl;
 </script>
 </body>
