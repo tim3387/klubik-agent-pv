@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "historyId": "602e8a27-cbf4-44b1-9716-de6d8866c189",
+  "currentRevision": "df73dcb1-bec0-4cf2-83e6-95d51b934ff0",
+  "pendingChanges": false,
+  "files": {
+    "assets/gsap.min.js": {
+      "hash": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/c1/c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    "assets/ja-1.webp": {
+      "hash": "9e990d319df2307150dbc672509fc392d6bd77b6219ab764c21b312a9518b82c",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/9e/9e990d319df2307150dbc672509fc392d6bd77b6219ab764c21b312a9518b82c"
+    },
+    "assets/ja-10.webp": {
+      "hash": "70de285445bc87b049a2826f06d1cbb9a0f3e101e493a21122c33ae0b76a56c6",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/70/70de285445bc87b049a2826f06d1cbb9a0f3e101e493a21122c33ae0b76a56c6"
+    },
+    "assets/ja-2.webp": {
+      "hash": "7a0289730ea7f72e96717f7588c71617a56c2586d30bcc5feae6efe009853629",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/7a/7a0289730ea7f72e96717f7588c71617a56c2586d30bcc5feae6efe009853629"
+    },
+    "assets/ja-3.webp": {
+      "hash": "64d1d2e5870a4d8efb8db6acb70f715e030b3461c0b764f987858470968483cd",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/64/64d1d2e5870a4d8efb8db6acb70f715e030b3461c0b764f987858470968483cd"
+    },
+    "assets/ja-4.webp": {
+      "hash": "12e5e8f3a3242d41273772f0851a0b3b59ee930e2ea6b9daa2e51a5269d60549",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/12/12e5e8f3a3242d41273772f0851a0b3b59ee930e2ea6b9daa2e51a5269d60549"
+    },
+    "assets/ja-5.webp": {
+      "hash": "768ebd23f130db72da922d9e23e2a550b4d0de80fdf0d5011981ebba8ef5e0cd",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/76/768ebd23f130db72da922d9e23e2a550b4d0de80fdf0d5011981ebba8ef5e0cd"
+    },
+    "assets/ja-6.webp": {
+      "hash": "6336a133c6dd217a1d0835026b12ade0a17b432050376f192926a71b7b4c6c69",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/63/6336a133c6dd217a1d0835026b12ade0a17b432050376f192926a71b7b4c6c69"
+    },
+    "assets/ja-7.webp": {
+      "hash": "2911d03c23c0254b4e777b4b3264bf24b93f2d92a96b544d6ee70b7bb07cdcf7",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/29/2911d03c23c0254b4e777b4b3264bf24b93f2d92a96b544d6ee70b7bb07cdcf7"
+    },
+    "assets/ja-8.webp": {
+      "hash": "9b68a5e9b55eb78214a09b01d789fd0fbd870c5d87b76070e5dbb9867760191b",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/9b/9b68a5e9b55eb78214a09b01d789fd0fbd870c5d87b76070e5dbb9867760191b"
+    },
+    "assets/ja-9.webp": {
+      "hash": "16e49f93c981582170ee662db155a2fca3c1edfdbb94eae03fc63c94d7d357e7",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/16/16e49f93c981582170ee662db155a2fca3c1edfdbb94eae03fc63c94d7d357e7"
+    },
+    "assets/logo-officiel.png": {
+      "hash": "4a3aaf1664b0c92ae2d06367ead79e288bea41989f3f0cfd1fbdbe17268e77b3",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/4a/4a3aaf1664b0c92ae2d06367ead79e288bea41989f3f0cfd1fbdbe17268e77b3"
+    },
+    "assets/montserrat-latin-600-normal.woff2": {
+      "hash": "d857325c360f7128b347ca924c1974967aaa886ba47dad22e4042d6c38b26a83",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/d8/d857325c360f7128b347ca924c1974967aaa886ba47dad22e4042d6c38b26a83"
+    },
+    "assets/montserrat-latin-700-normal.woff2": {
+      "hash": "f9d9e65b15372cebcafc3acd1e664a564c5c4b23278de4d5760de9a13c530371",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/f9/f9d9e65b15372cebcafc3acd1e664a564c5c4b23278de4d5760de9a13c530371"
+    },
+    "assets/montserrat-latin-800-normal.woff2": {
+      "hash": "ba826fb84c2e961578adf3a08b5778b87905d4443445d1d56d84f9f157d5ea4b",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/ba/ba826fb84c2e961578adf3a08b5778b87905d4443445d1d56d84f9f157d5ea4b"
+    },
+    "assets/montserrat-latin-900-normal.woff2": {
+      "hash": "5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/5b/5b6958520638bb8609f9eacb17c4d189563efeae96d5da49f7c2043988697205"
+    },
+    "index.html": {
+      "hash": "6d49b96ca10a1c52e3b36e6aa5b49f1eaa8fda6e5ddadf22cd443b8b58655281",
+      "content": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/6d/6d49b96ca10a1c52e3b36e6aa5b49f1eaa8fda6e5ddadf22cd443b8b58655281"
+    }
+  },
+  "revisions": {
+    "df73dcb1-bec0-4cf2-83e6-95d51b934ff0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797873786528,
+      "endedAt": 1797873786529,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/c0/c03ff0704517a393e2933534a86c94d3aa4b3275a00db52547be49fb603ac56f",
+          "after": "/root/.cache/hyperframes/history/602e8a27-cbf4-44b1-9716-de6d8866c189/blobs/6d/6d49b96ca10a1c52e3b36e6aa5b49f1eaa8fda6e5ddadf22cd443b8b58655281"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "b00a9fa6-4d77-4e57-8fe2-a2292637be51",
+      "completedAt": 1797873828120,
+      "output": "/tmp/claude-0/-home-user-klubik-agent-pv/efe2b84d-83e7-59d8-9cfa-e7ec57dfd77d/scratchpad/molette-muet.mp4",
+      "status": "completed",
+      "revision": "df73dcb1-bec0-4cf2-83e6-95d51b934ff0"
+    },
+    "retainedRevisions": [
+      "df73dcb1-bec0-4cf2-83e6-95d51b934ff0"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

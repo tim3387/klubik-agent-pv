@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<title>Klubik - Ce qu'on crée pour ton club (molette)</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:M;font-weight:600;src:url(assets/montserrat-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:M;font-weight:700;src:url(assets/montserrat-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:M;font-weight:800;src:url(assets/montserrat-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:M;font-weight:900;src:url(assets/montserrat-latin-900-normal.woff2) format("woff2")}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF3FF}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#EEF3FF;font-family:M,sans-serif;color:#0A0A0A}
+.bg{position:absolute;inset:0;background:radial-gradient(1000px 1100px at 70% 62%,#FFFFFF 0%,#EEF3FF 72%)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(rgba(10,10,10,.05) 1px,transparent 1px);background-size:22px 22px}
+#ticks{position:absolute;left:0;top:0;width:0;height:0}
+#ticks i{position:absolute;left:0;top:-1.5px;height:3px;border-radius:2px;background:#0A0A0A;transform-origin:0 50%}
+.lab{position:absolute;left:0;top:0;transform-origin:0 50%;white-space:nowrap;font-weight:800;font-size:40px;line-height:1.05;letter-spacing:-.01em}
+.lab span{display:block}
+.card{position:absolute;left:0;top:0;width:400px;height:500px;margin:-250px 0 0 -200px;border-radius:26px;overflow:hidden;background:#fff}
+.card img{display:block;width:100%;height:100%;object-fit:cover}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="16.667" data-width="1080" data-height="1920" data-fps="30">
+  <div id="bg" class="bg clip" data-start="0" data-duration="16.667" data-track-index="0"><div class="dots"></div></div>
+  <div id="wheel" class="clip" data-start="0" data-duration="16.667" data-track-index="1" style="position:absolute;inset:0">
+    <div id="ticks"></div>
+    <div id="labs"></div>
+    <div id="cards"></div>
+    <svg style="position:absolute;left:34px;top:1093px" width="56" height="54" viewBox="0 0 56 54"><path d="M4 4 L52 27 L4 50 L16 27 Z" fill="#1353F4"/></svg>
+  </div>
+  <div id="top" class="clip" data-start="0" data-duration="16.667" data-track-index="2" style="position:absolute;left:0;right:0;top:0;height:520px;z-index:100;background:linear-gradient(#EEF3FF 70%,rgba(238,243,255,0))">
+    <img src="assets/logo-officiel.png" style="position:absolute;left:70px;top:130px;width:210px" alt="">
+    <div style="position:absolute;left:70px;top:230px;font-weight:900;font-size:86px;line-height:.98;letter-spacing:-.04em;text-transform:uppercase">Ce qu'on crée<br><span style="color:#1353F4">pour ton club</span></div>
+  </div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+var ITEMS = [
+  ["ja-5", "Jour de match"], ["ja-2", "Anniversaire|joueuse"], ["ja-3", "Calendrier|du mois"], ["ja-7", "Match|féminin"],
+  ["ja-1", "Équipe de|la semaine"], ["ja-4", "Programme|du week-end"], ["ja-10", "Groupe|du week-end"], ["ja-6", "Joueur|à l'affiche"],
+  ["ja-9", "Anniversaire|joueur"], ["ja-8", "Match|masculin"]
+];
+var N = ITEMS.length, CX = -700, CY = 1120, R1 = 790, RL = 830, R2 = 1460, DA = 14 * Math.PI / 180;
+var ticks = document.getElementById("ticks"), labs = document.getElementById("labs"), cards = document.getElementById("cards");
+// graduations (4 par cran), sur toute la roue
+var TK = [];
+for (var k = 0; k < N * 4; k++) { var e = document.createElement("i"); ticks.appendChild(e); TK.push(e); }
+var L = [], C = [];
+ITEMS.forEach(function (it) {
+  var l = document.createElement("div"); l.className = "lab";
+  l.innerHTML = it[1].split("|").map(function (s) { return "<span>" + s + "</span>"; }).join(""); labs.appendChild(l); L.push(l);
+  var c = document.createElement("div"); c.className = "card"; c.innerHTML = '<img src="assets/' + it[0] + '.webp" alt="">'; cards.appendChild(c); C.push(c);
+});
+function wrap(x) { x = x % N; if (x < -N / 2) x += N; if (x >= N / 2) x -= N; return x; }
+function render(p) {
+  for (var k = 0; k < TK.length; k++) {
+    var a = wrap(k / 4 - p) * DA, big = (k % 4 === 0);
+    var x = CX + R1 * Math.cos(a), y = CY + R1 * Math.sin(a), w = big ? 46 : 26;
+    TK[k].style.width = w + "px"; TK[k].style.opacity = Math.max(0, (big ? .55 : .25) * (1 - Math.abs(a) / 1.1));
+    TK[k].style.transform = "translate(" + (x - (big ? 10 : 0)) + "px," + y + "px) rotate(" + (a * 180 / Math.PI) + "deg)";
+  }
+  for (var i = 0; i < N; i++) {
+    var d = wrap(i - p), a = d * DA, s = Math.max(0, 1 - Math.abs(d));
+    var lx = CX + RL * Math.cos(a), ly = CY + RL * Math.sin(a);
+    var l = L[i];
+    l.style.transform = "translate(" + (lx + 20) + "px," + (ly - (l.offsetHeight / 2)) + "px) rotate(" + (a * 180 / Math.PI) + "deg) scale(" + (1 + .25 * s) + ")";
+    l.style.color = s > .5 ? "#1353F4" : "#6B7280";
+    l.style.opacity = Math.max(0, (.55 + .45 * s) * (1 - Math.max(0, Math.abs(d) - 3) / 1.2));
+    var cx = CX + R2 * Math.cos(a), cy = CY + R2 * Math.sin(a), sc = .5 + .5 * s;
+    var c = C[i];
+    c.style.transform = "translate(" + cx + "px," + cy + "px) scale(" + sc + ")";
+    c.style.opacity = Math.max(0, (.4 + .6 * s) * (1 - Math.max(0, Math.abs(d) - 2.2) / 1));
+    c.style.zIndex = Math.round(10 + 10 * s);
+    c.style.boxShadow = "0 " + (20 + 30 * s) + "px " + (40 + 50 * s) + "px -20px rgba(19,83,244," + (.15 + .45 * s) + ")";
+    c.style.filter = "saturate(" + (.35 + .65 * s) + ")";
+  }
+}
+var tl = gsap.timeline({ paused: true });
+// crans alternés 2 temps / 3 temps (1 temps = 0,6667 s), en boucle parfaite : 10 crans = 25 temps
+var B = 0.6667, MOVE = .55, ENDS = [], acc = 0;
+for (var s = 0; s < N; s++) { acc += (s % 2 === 0 ? 2 : 3) * B; ENDS.push(acc); }
+var ease = gsap.parseEase("power3.inOut");
+function pOf(t) {
+  for (var s = 0; s < N; s++) {
+    var e = ENDS[s], st = e - MOVE;
+    if (t < st) return s;
+    if (t < e) return s + ease((t - st) / MOVE);
+  }
+  return N;
+}
+var o = { t: 0 };
+render(0);
+tl.to(o, { t: 16.667, duration: 16.667, ease: "none", onUpdate: function () { render(pOf(o.t)); } }, 0);
+tl.set({}, {}, 16.667);
+window.__timelines["main"] = tl;
+</script>
+</body>
+</html>
