@@ -20,21 +20,28 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#EEF3FF}
 .lab{position:absolute;left:0;top:0;transform-origin:0 50%;white-space:nowrap;font-weight:800;font-size:40px;line-height:1.05;letter-spacing:-.01em}
 .lab span{display:block}
 .card{position:absolute;left:0;top:0;width:400px;height:500px;margin:-250px 0 0 -200px;border-radius:26px;overflow:hidden;background:#fff}
+.btn{position:absolute;left:0;right:0;margin:0 auto;width:max-content;top:1150px;background:#fff;color:#0A0A0A;font-weight:800;font-size:32px;letter-spacing:.06em;padding:22px 46px;border-radius:999px;white-space:nowrap}
 .card img{display:block;width:100%;height:100%;object-fit:cover}
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="14.667" data-width="1080" data-height="1920" data-fps="30">
-  <div id="bg" class="bg clip" data-start="0" data-duration="14.667" data-track-index="0"><div class="dots"></div></div>
-  <div id="wheel" class="clip" data-start="0" data-duration="14.667" data-track-index="1" style="position:absolute;inset:0">
+<div id="root" data-composition-id="main" data-start="0" data-duration="18.000" data-width="1080" data-height="1920" data-fps="30">
+  <div id="bg" class="bg clip" data-start="0" data-duration="15.300" data-track-index="0"><div class="dots"></div></div>
+  <div id="wheel" class="clip" data-start="0" data-duration="15.300" data-track-index="1" style="position:absolute;inset:0">
     <div id="ticks"></div>
     <div id="labs"></div>
     <div id="cards"></div>
     <svg style="position:absolute;left:34px;top:1093px" width="56" height="54" viewBox="0 0 56 54"><path d="M4 4 L52 27 L4 50 L16 27 Z" fill="#1353F4"/></svg>
   </div>
-  <div id="top" class="clip" data-start="0" data-duration="14.667" data-track-index="2" style="position:absolute;left:0;right:0;top:0;height:400px;z-index:100;background:linear-gradient(#EEF3FF 72%,rgba(238,243,255,0))">
+  <div id="top" class="clip" data-start="0" data-duration="15.300" data-track-index="2" style="position:absolute;left:0;right:0;top:0;height:400px;z-index:100;background:linear-gradient(#EEF3FF 72%,rgba(238,243,255,0))">
     <img src="assets/logo-officiel.png" style="position:absolute;left:70px;top:118px;width:150px" alt="">
     <div style="position:absolute;left:70px;top:190px;font-weight:900;font-size:62px;line-height:.98;letter-spacing:-.04em;text-transform:uppercase">Ce qu'on crée<br><span style="color:#1353F4">pour ton club</span></div>
+  </div>
+  <!-- Fin : fond noir + logo -->
+  <div id="fin" class="clip" data-start="14.567" data-duration="3.433" data-track-index="3" style="position:absolute;inset:0;z-index:200;background:#0A0A0A;color:#fff;clip-path:circle(0px at 62px 1120px)">
+    <img id="endlogo" src="assets/logo-officiel.png" style="position:absolute;left:250px;top:850px;width:580px;opacity:0" alt="">
+    <div id="serv" style="position:absolute;left:0;right:0;top:1060px;text-align:center;font-weight:700;font-size:28px;letter-spacing:.22em;color:rgba(255,255,255,.75);opacity:0">LOGOS · MAILLOTS · RÉSEAUX SOCIAUX</div>
+    <div id="cta" class="btn" style="opacity:0">ON EN PARLE ?</div>
   </div>
 </div>
 <script>
@@ -95,7 +102,12 @@ function pOf(t) {
 var o = { t: 0 };
 render(0);
 tl.to(o, { t: 14.667, duration: 14.667, ease: "none", onUpdate: function () { render(pOf(o.t)); } }, 0);
-tl.set({}, {}, 14.667);
+// fin : le noir s'ouvre depuis la flèche, puis logo, services, bouton
+tl.fromTo("#fin", { clipPath: "circle(0px at 62px 1120px)" }, { clipPath: "circle(2300px at 62px 1120px)", duration: .45, ease: "power2.in" }, 14.667);
+tl.fromTo("#endlogo", { opacity: 0, scale: .6, y: 30 }, { opacity: 1, scale: 1, y: 0, duration: .5, ease: "back.out(2)" }, 15.2);
+tl.fromTo("#serv", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: .4, ease: "power2.out" }, 15.65);
+tl.fromTo("#cta", { opacity: 0, scale: .8 }, { opacity: 1, scale: 1, duration: .4, ease: "back.out(2)" }, 16.0);
+tl.set({}, {}, 18.0);
 window.__timelines["main"] = tl;
 </script>
 </body>
