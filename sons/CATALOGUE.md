@@ -22,5 +22,13 @@ Catégories : `musiques/` (fonds musicaux libres de droits), `interface/` (whoos
 | Frappe au clavier | `type/key__keypress-001.ogg` à `-004` |
 | Fin sur le logo | `boom/kdig__lowDown.ogg` |
 
+## Effets Mixkit (licence libre, usage commercial, sans mention)
+| Fichier (`sons/lib/effets/`) | Usage |
+|---|---|
+| `verrou-mixkit-2853.mp3` (Safe lock) | « Clac » d'un cran qui se verrouille, arrivée d'un élément |
+| `cran-metal-mixkit-2857.mp3` (Gear fast lock tap) | Les 45 premières ms = un petit cran de molette |
+
+Molette (réel `2026-12-21-molette-pack-ja`) : `sfx_crans.py` dans le dossier du réel recrée le son (crans pendant la rotation, verrou + coup grave à chaque arrêt, fin sur le logo).
+
 ## Règles de mixage
 Voix 0 dB, musique −18 dB, effets −10 à −6 dB, crête finale ≤ −1 dB.

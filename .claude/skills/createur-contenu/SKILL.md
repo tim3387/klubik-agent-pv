@@ -190,6 +190,9 @@ Le mixage se fait dans le bac à sable Higgsfield : écris un petit script qui p
 - Il préfère une liste courte et lisible (4 éléments) à une liste longue et rapide. Pour raccourcir, enlève des éléments plutôt que d'accélérer.
 - Une intro en mots isolés (« TON / CLUB / MÉRITE… ») peut rester rapide, environ 0,6 s par mot.
 - **Légendes Instagram** : toujours dans un bloc de code (il la copie d'un geste sur son téléphone), au format : accroche, 1 à 2 lignes, liste avec ✅, une phrase de chute, appel à l'action 👉, 5 hashtags maximum. Les remarques vont en dehors du bloc.
+- **Son** : quand la référence est rythmée par des bruitages (crans, clics), refais ces bruitages plutôt que de les remplacer par une musique. Propose la version avec musique en option ; pour la molette, il a gardé les crans seuls.
+- **Musique** : vérifie qu'elle ne retombe pas sur un passage calme pendant le réel (mesure le volume seconde par seconde) : un creux s'entend comme une musique qui s'arrête.
+- **Fin** : toujours le fond noir + logo, même pour un réel en boucle (oubli sur la molette v3).
 
 ## 7. Aller plus loin (guides)
 - `docs/guides/checklist-reel.md` : les questions à poser avant de construire (objectif, cible, hook, structure d'un réel de vente).
